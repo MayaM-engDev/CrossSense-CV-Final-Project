@@ -1,0 +1,3 @@
+dataset,backbone,protocol,method,shots,accuracy
+Flowers102,ViT-L/14,official_test,CLIP zero-shot,0,79.20
+Flowers102,ViT-L/14,official_test,CuPL,0,80.79
