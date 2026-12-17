@@ -1,11 +1,20 @@
 # Adapted from https://github.com/gaopengcuhk/Tip-Adapter (commit d0e2d6f), utils.py: pre_load_features
-# Changes: none (verbatim copy before adding backbone-specific cache_dir)
+# Changes: store features in a backbone-specific subdirectory under cache_dir (replacing '/' with '-') and ensure the directory exists
+import os
 import paths
 from tqdm import tqdm
 import torch
 
 
 def pre_load_features(cfg, split, clip_model, loader):
+    cache_dir = cfg['cache_dir']
+    if 'backbone' in cfg:
+        backbone_tag = cfg['backbone'].replace('/', '-')
+        if os.path.basename(os.path.normpath(cache_dir)) != backbone_tag:
+            cache_dir = os.path.join(cache_dir, backbone_tag)
+
+    feat_path = os.path.join(cache_dir, split + "_f.pt")
+    label_path = os.path.join(cache_dir, split + "_l.pt")
 
     if cfg['load_pre_feat'] == False:
         features, labels = [], []
@@ -20,11 +29,12 @@ def pre_load_features(cfg, split, clip_model, loader):
 
         features, labels = torch.cat(features), torch.cat(labels)
 
-        torch.save(features, cfg['cache_dir'] + "/" + split + "_f.pt")
-        torch.save(labels, cfg['cache_dir'] + "/" + split + "_l.pt")
-   
+        os.makedirs(cache_dir, exist_ok=True)
+        torch.save(features, feat_path)
+        torch.save(labels, label_path)
+
     else:
-        features = torch.load(cfg['cache_dir'] + "/" + split + "_f.pt")
-        labels = torch.load(cfg['cache_dir'] + "/" + split + "_l.pt")
-    
+        features = torch.load(feat_path)
+        labels = torch.load(label_path)
+
     return features, labels
