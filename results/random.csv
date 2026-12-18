@@ -1,0 +1,2 @@
+method,dataset,backbone,shots,acc
+Random,Flowers102,N/A,0,0.98
