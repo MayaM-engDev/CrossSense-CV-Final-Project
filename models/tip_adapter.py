@@ -1,5 +1,7 @@
 # Adapted from https://github.com/gaopengcuhk/Tip-Adapter (commit d0e2d6f), utils.py: search_hp & main.py: run_tip_adapter
-# Changes: none
+# Changes: import cls_acc from eval.metrics; return the test accuracy from run_tip_adapter as well as printing it
+
+from eval.metrics import cls_acc
 
 
 def search_hp(cfg, cache_keys, cache_values, features, labels, clip_weights, adapter=None):
@@ -72,3 +74,4 @@ def run_tip_adapter(cfg, cache_keys, cache_values, val_features, val_labels, tes
     tip_logits = clip_logits + cache_logits * best_alpha
     acc = cls_acc(tip_logits, test_labels)
     print("**** Tip-Adapter's test accuracy: {:.2f}. ****\n".format(acc))
+    return acc
