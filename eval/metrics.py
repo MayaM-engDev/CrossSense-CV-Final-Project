@@ -1,5 +1,5 @@
 # Adapted from https://github.com/gaopengcuhk/Tip-Adapter (commit d0e2d6f), utils.py: cls_acc
-# Changes: none
+# Changes: replaced .cpu().numpy() with .item() for NumPy 2.x compatibility
 
 import csv
 import os
@@ -10,12 +10,9 @@ import torch
 def cls_acc(output, target, topk=1):
     pred = output.topk(topk, 1, True, True)[1].t()
     correct = pred.eq(target.view(1, -1).expand_as(pred))
-    acc = float(correct[: topk].reshape(-1).float().sum(0, keepdim=True).cpu().numpy())
+    acc = float(correct[: topk].reshape(-1).float().sum(0, keepdim=True).item())
     acc = 100 * acc / target.shape[0]
     return acc
-
-
-
 
 
 def random_baseline_acc(num_classes, seed=42):
