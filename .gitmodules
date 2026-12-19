@@ -1,0 +1,6 @@
+[submodule "third_party/Tip-Adapter"]
+	path = third_party/Tip-Adapter
+	url = https://github.com/gaopengcuhk/Tip-Adapter
+[submodule "third_party/CuPL"]
+	path = third_party/CuPL
+	url = https://github.com/sarahpratt/CuPL
