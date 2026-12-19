@@ -1,0 +1,3 @@
+dataset,backbone,protocol,method,shots,accuracy
+Caltech101,N/A,paper_split,Random,0,1.0
+Flowers102,N/A,paper_split,Random,0,0.98
