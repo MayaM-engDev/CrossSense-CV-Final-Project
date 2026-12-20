@@ -1,0 +1,11 @@
+dataset,backbone,protocol,method,shots,accuracy
+caltech101,RN50,paper_split,tip_adapter_f,1,89.57
+caltech101,RN50,paper_split,tip_adapter_f,2,90.14
+caltech101,RN50,paper_split,tip_adapter_f,4,91.03
+caltech101,RN50,paper_split,tip_adapter_f,8,92.45
+caltech101,RN50,paper_split,tip_adapter_f,16,93.02
+oxford_flowers,RN50,paper_split,tip_adapter_f,1,78.81
+oxford_flowers,RN50,paper_split,tip_adapter_f,2,82.34
+oxford_flowers,RN50,paper_split,tip_adapter_f,4,86.93
+oxford_flowers,RN50,paper_split,tip_adapter_f,8,90.05
+oxford_flowers,RN50,paper_split,tip_adapter_f,16,93.79

@@ -1,0 +1,262 @@
+/content/tip-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py:617: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+
+Running configs.
+{'root_path': '/content/drive/MyDrive/CrossSense_DATA/DATA', 'load_cache': False, 'load_pre_feat': False, 'search_hp': True, 'search_scale': [50, 50], 'search_step': [200, 20], 'init_beta': 1, 'init_alpha': 10, 'dataset': 'oxford_flowers', 'shots': 4, 'backbone': 'RN50', 'lr': 0.001, 'augment_epoch': 10, 'train_epoch': 20, 'cache_dir': './caches/oxford_flowers'} 
+
+Preparing dataset.
+Reading split from /content/drive/MyDrive/CrossSense_DATA/DATA/oxford_flowers/split_zhou_OxfordFlowers.json
+Creating a 4-shot dataset
+
+Getting textual features as CLIP's classifier.
+
+Constructing cache model by few-shot visual features and labels.
+Augment Epoch: 0 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [01:21<01:21, 81.73s/it]100%|██████████| 2/2 [01:21<00:00, 33.80s/it]100%|██████████| 2/2 [01:22<00:00, 41.04s/it]
+Augment Epoch: 1 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:04<00:04,  4.98s/it]100%|██████████| 2/2 [00:05<00:00,  2.31s/it]100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+Augment Epoch: 2 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.74s/it]100%|██████████| 2/2 [00:04<00:00,  1.79s/it]100%|██████████| 2/2 [00:04<00:00,  2.14s/it]
+Augment Epoch: 3 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.27s/it]100%|██████████| 2/2 [00:03<00:00,  1.60s/it]100%|██████████| 2/2 [00:03<00:00,  1.90s/it]
+Augment Epoch: 4 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.43s/it]100%|██████████| 2/2 [00:03<00:00,  1.67s/it]100%|██████████| 2/2 [00:04<00:00,  2.04s/it]
+Augment Epoch: 5 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.20s/it]100%|██████████| 2/2 [00:05<00:00,  2.39s/it]100%|██████████| 2/2 [00:05<00:00,  2.88s/it]
+Augment Epoch: 6 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.33s/it]100%|██████████| 2/2 [00:03<00:00,  1.63s/it]100%|██████████| 2/2 [00:03<00:00,  1.94s/it]
+Augment Epoch: 7 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.32s/it]100%|██████████| 2/2 [00:03<00:00,  1.63s/it]100%|██████████| 2/2 [00:03<00:00,  1.94s/it]
+Augment Epoch: 8 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:04<00:04,  4.79s/it]100%|██████████| 2/2 [00:05<00:00,  2.23s/it]100%|██████████| 2/2 [00:05<00:00,  2.71s/it]
+Augment Epoch: 9 / 10
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.79s/it]100%|██████████| 2/2 [00:04<00:00,  1.83s/it]100%|██████████| 2/2 [00:04<00:00,  2.18s/it]
+
+Loading visual features and labels from val set.
+  0%|          | 0/26 [00:00<?, ?it/s]  4%|▍         | 1/26 [00:05<02:15,  5.44s/it] 12%|█▏        | 3/26 [00:05<00:33,  1.47s/it] 15%|█▌        | 4/26 [00:05<00:22,  1.00s/it] 19%|█▉        | 5/26 [00:05<00:14,  1.41it/s] 27%|██▋       | 7/26 [00:06<00:07,  2.42it/s] 31%|███       | 8/26 [00:06<00:06,  2.96it/s] 35%|███▍      | 9/26 [00:09<00:20,  1.22s/it] 38%|███▊      | 10/26 [00:10<00:15,  1.01it/s] 42%|████▏     | 11/26 [00:10<00:11,  1.35it/s] 46%|████▌     | 12/26 [00:10<00:08,  1.75it/s] 50%|█████     | 13/26 [00:10<00:05,  2.28it/s] 54%|█████▍    | 14/26 [00:10<00:04,  2.92it/s] 58%|█████▊    | 15/26 [00:10<00:03,  3.65it/s] 62%|██████▏   | 16/26 [00:10<00:02,  4.43it/s] 65%|██████▌   | 17/26 [00:14<00:11,  1.28s/it] 69%|██████▉   | 18/26 [00:14<00:07,  1.08it/s] 73%|███████▎  | 19/26 [00:14<00:04,  1.45it/s] 77%|███████▋  | 20/26 [00:14<00:03,  1.94it/s] 81%|████████  | 21/26 [00:15<00:01,  2.56it/s] 88%|████████▊ | 23/26 [00:15<00:00,  3.92it/s] 92%|█████████▏| 24/26 [00:15<00:00,  4.61it/s] 96%|█████████▌| 25/26 [00:15<00:00,  3.80it/s]100%|██████████| 26/26 [00:15<00:00,  4.42it/s]100%|██████████| 26/26 [00:16<00:00,  1.62it/s]
+
+Loading visual features and labels from test set.
+  0%|          | 0/39 [00:00<?, ?it/s]  3%|▎         | 1/39 [00:04<02:37,  4.15s/it]  5%|▌         | 2/39 [00:04<01:08,  1.86s/it]  8%|▊         | 3/39 [00:04<00:38,  1.06s/it] 13%|█▎        | 5/39 [00:04<00:17,  1.92it/s] 18%|█▊        | 7/39 [00:04<00:10,  3.04it/s] 21%|██        | 8/39 [00:05<00:08,  3.63it/s] 23%|██▎       | 9/39 [00:09<00:37,  1.24s/it] 26%|██▌       | 10/39 [00:09<00:30,  1.06s/it] 28%|██▊       | 11/39 [00:09<00:22,  1.25it/s] 31%|███       | 12/39 [00:09<00:16,  1.64it/s] 33%|███▎      | 13/39 [00:10<00:12,  2.12it/s] 36%|███▌      | 14/39 [00:10<00:14,  1.78it/s] 38%|███▊      | 15/39 [00:10<00:10,  2.34it/s] 41%|████      | 16/39 [00:11<00:07,  2.94it/s] 44%|████▎     | 17/39 [00:15<00:32,  1.47s/it] 46%|████▌     | 18/39 [00:15<00:24,  1.15s/it] 49%|████▊     | 19/39 [00:15<00:16,  1.19it/s] 54%|█████▍    | 21/39 [00:15<00:09,  1.98it/s] 56%|█████▋    | 22/39 [00:16<00:07,  2.25it/s] 62%|██████▏   | 24/39 [00:16<00:04,  3.41it/s] 64%|██████▍   | 25/39 [00:19<00:11,  1.19it/s] 67%|██████▋   | 26/39 [00:19<00:09,  1.35it/s] 72%|███████▏  | 28/39 [00:19<00:05,  2.10it/s] 74%|███████▍  | 29/39 [00:19<00:03,  2.51it/s] 77%|███████▋  | 30/39 [00:20<00:03,  2.46it/s] 79%|███████▉  | 31/39 [00:20<00:02,  2.99it/s] 82%|████████▏ | 32/39 [00:20<00:01,  3.62it/s] 85%|████████▍ | 33/39 [00:22<00:04,  1.37it/s] 87%|████████▋ | 34/39 [00:22<00:02,  1.73it/s] 92%|█████████▏| 36/39 [00:22<00:01,  2.79it/s] 95%|█████████▍| 37/39 [00:22<00:00,  3.38it/s] 97%|█████████▋| 38/39 [00:22<00:00,  4.05it/s]100%|██████████| 39/39 [00:23<00:00,  4.63it/s]100%|██████████| 39/39 [00:23<00:00,  1.68it/s]
+
+-------- Searching hyperparameters on the val set. --------
+
+**** Zero-shot CLIP's val accuracy: 66.56. ****
+
+**** Tip-Adapter's val accuracy: 76.91. ****
+
+New best setting, beta: 0.10, alpha: 0.10; accuracy: 66.56
+New best setting, beta: 0.10, alpha: 2.60; accuracy: 66.99
+New best setting, beta: 0.10, alpha: 5.09; accuracy: 67.48
+New best setting, beta: 0.10, alpha: 7.58; accuracy: 67.79
+New best setting, beta: 0.10, alpha: 10.08; accuracy: 68.03
+New best setting, beta: 0.10, alpha: 12.57; accuracy: 68.40
+New best setting, beta: 0.10, alpha: 15.07; accuracy: 69.08
+New best setting, beta: 0.10, alpha: 17.57; accuracy: 69.26
+New best setting, beta: 0.10, alpha: 20.06; accuracy: 69.75
+New best setting, beta: 0.10, alpha: 22.55; accuracy: 69.81
+New best setting, beta: 0.10, alpha: 25.05; accuracy: 70.30
+New best setting, beta: 0.10, alpha: 27.55; accuracy: 70.55
+New best setting, beta: 0.10, alpha: 30.04; accuracy: 71.16
+New best setting, beta: 0.10, alpha: 32.53; accuracy: 71.46
+New best setting, beta: 0.10, alpha: 35.03; accuracy: 71.83
+New best setting, beta: 0.10, alpha: 37.52; accuracy: 72.32
+New best setting, beta: 0.10, alpha: 40.02; accuracy: 72.69
+New best setting, beta: 0.10, alpha: 42.52; accuracy: 72.99
+New best setting, beta: 0.10, alpha: 45.01; accuracy: 73.48
+New best setting, beta: 0.10, alpha: 47.51; accuracy: 73.91
+New best setting, beta: 0.35, alpha: 15.07; accuracy: 74.22
+New best setting, beta: 0.35, alpha: 17.57; accuracy: 74.95
+New best setting, beta: 0.35, alpha: 20.06; accuracy: 75.51
+New best setting, beta: 0.35, alpha: 22.55; accuracy: 76.12
+New best setting, beta: 0.35, alpha: 25.05; accuracy: 76.73
+New best setting, beta: 0.35, alpha: 27.55; accuracy: 77.16
+New best setting, beta: 0.35, alpha: 30.04; accuracy: 77.77
+New best setting, beta: 0.35, alpha: 32.53; accuracy: 77.89
+New best setting, beta: 0.35, alpha: 35.03; accuracy: 78.51
+New best setting, beta: 0.35, alpha: 37.52; accuracy: 78.57
+New best setting, beta: 0.35, alpha: 40.02; accuracy: 78.75
+New best setting, beta: 0.35, alpha: 42.52; accuracy: 79.12
+New best setting, beta: 0.35, alpha: 45.01; accuracy: 79.30
+New best setting, beta: 0.35, alpha: 47.51; accuracy: 79.55
+New best setting, beta: 0.60, alpha: 30.04; accuracy: 79.73
+New best setting, beta: 0.60, alpha: 32.53; accuracy: 80.10
+New best setting, beta: 0.60, alpha: 35.03; accuracy: 80.22
+New best setting, beta: 0.60, alpha: 37.52; accuracy: 80.34
+New best setting, beta: 0.60, alpha: 40.02; accuracy: 80.65
+New best setting, beta: 0.60, alpha: 45.01; accuracy: 80.83
+New best setting, beta: 0.85, alpha: 32.53; accuracy: 80.89
+New best setting, beta: 0.85, alpha: 35.03; accuracy: 81.02
+New best setting, beta: 0.85, alpha: 40.02; accuracy: 81.08
+New best setting, beta: 1.35, alpha: 22.55; accuracy: 81.14
+New best setting, beta: 1.60, alpha: 30.04; accuracy: 81.26
+New best setting, beta: 2.35, alpha: 22.55; accuracy: 81.32
+New best setting, beta: 3.34, alpha: 17.57; accuracy: 81.51
+New best setting, beta: 4.09, alpha: 12.57; accuracy: 81.63
+New best setting, beta: 4.34, alpha: 12.57; accuracy: 81.87
+New best setting, beta: 6.84, alpha: 10.08; accuracy: 81.94
+New best setting, beta: 7.09, alpha: 10.08; accuracy: 82.00
+New best setting, beta: 7.34, alpha: 10.08; accuracy: 82.06
+New best setting, beta: 8.08, alpha: 10.08; accuracy: 82.12
+New best setting, beta: 8.33, alpha: 12.57; accuracy: 82.24
+New best setting, beta: 8.58, alpha: 12.57; accuracy: 82.30
+New best setting, beta: 9.08, alpha: 12.57; accuracy: 82.42
+New best setting, beta: 10.08, alpha: 12.57; accuracy: 82.49
+New best setting, beta: 10.83, alpha: 15.07; accuracy: 82.61
+New best setting, beta: 12.33, alpha: 15.07; accuracy: 82.67
+New best setting, beta: 12.57, alpha: 15.07; accuracy: 82.73
+New best setting, beta: 14.82, alpha: 17.57; accuracy: 82.79
+New best setting, beta: 15.32, alpha: 17.57; accuracy: 82.91
+New best setting, beta: 15.57, alpha: 17.57; accuracy: 82.98
+New best setting, beta: 18.31, alpha: 20.06; accuracy: 83.16
+New best setting, beta: 20.56, alpha: 25.05; accuracy: 83.22
+New best setting, beta: 20.81, alpha: 25.05; accuracy: 83.28
+New best setting, beta: 21.56, alpha: 27.55; accuracy: 83.34
+
+After searching, the best accuarcy: 83.34.
+
+
+-------- Evaluating on the test set. --------
+
+**** Zero-shot CLIP's test accuracy: 66.02. ****
+
+**** Tip-Adapter's test accuracy: 83.11. ****
+
+Train Epoch: 0 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.57s/it]100%|██████████| 2/2 [00:05<00:00,  2.43s/it]100%|██████████| 2/2 [00:05<00:00,  2.97s/it]
+LR: 0.000994, Acc: 0.6373 (260.0/408), Loss: 1.8965
+**** Tip-Adapter-F's test accuracy: 55.91. ****
+
+Train Epoch: 1 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.71s/it]100%|██████████| 2/2 [00:03<00:00,  1.67s/it]100%|██████████| 2/2 [00:04<00:00,  2.04s/it]
+LR: 0.000976, Acc: 0.7157 (292.0/408), Loss: 1.1438
+**** Tip-Adapter-F's test accuracy: 72.51. ****
+
+Train Epoch: 2 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.66s/it]100%|██████████| 2/2 [00:03<00:00,  1.65s/it]100%|██████████| 2/2 [00:04<00:00,  2.02s/it]
+LR: 0.000946, Acc: 0.8456 (345.0/408), Loss: 0.5371
+**** Tip-Adapter-F's test accuracy: 72.72. ****
+
+Train Epoch: 3 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.58s/it]100%|██████████| 2/2 [00:05<00:00,  2.44s/it]100%|██████████| 2/2 [00:06<00:00,  3.01s/it]
+LR: 0.000905, Acc: 0.8971 (366.0/408), Loss: 0.3948
+**** Tip-Adapter-F's test accuracy: 74.95. ****
+
+Train Epoch: 4 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.81s/it]100%|██████████| 2/2 [00:04<00:00,  1.71s/it]100%|██████████| 2/2 [00:04<00:00,  2.09s/it]
+LR: 0.000854, Acc: 0.9191 (375.0/408), Loss: 0.2336
+**** Tip-Adapter-F's test accuracy: 80.80. ****
+
+Train Epoch: 5 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.77s/it]100%|██████████| 2/2 [00:04<00:00,  1.69s/it]100%|██████████| 2/2 [00:04<00:00,  2.08s/it]
+LR: 0.000794, Acc: 0.9632 (393.0/408), Loss: 0.1044
+**** Tip-Adapter-F's test accuracy: 84.00. ****
+
+Train Epoch: 6 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:04<00:04,  4.44s/it]100%|██████████| 2/2 [00:04<00:00,  1.97s/it]100%|██████████| 2/2 [00:04<00:00,  2.44s/it]
+LR: 0.000727, Acc: 0.9828 (401.0/408), Loss: 0.0575
+**** Tip-Adapter-F's test accuracy: 84.98. ****
+
+Train Epoch: 7 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.37s/it]100%|██████████| 2/2 [00:05<00:00,  2.35s/it]100%|██████████| 2/2 [00:05<00:00,  2.87s/it]
+LR: 0.000655, Acc: 0.9951 (406.0/408), Loss: 0.0376
+**** Tip-Adapter-F's test accuracy: 85.22. ****
+
+Train Epoch: 8 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.73s/it]100%|██████████| 2/2 [00:03<00:00,  1.68s/it]100%|██████████| 2/2 [00:04<00:00,  2.05s/it]
+LR: 0.000578, Acc: 0.9951 (406.0/408), Loss: 0.0342
+**** Tip-Adapter-F's test accuracy: 85.22. ****
+
+Train Epoch: 9 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.79s/it]100%|██████████| 2/2 [00:04<00:00,  1.70s/it]100%|██████████| 2/2 [00:04<00:00,  2.14s/it]
+LR: 0.000500, Acc: 0.9926 (405.0/408), Loss: 0.0359
+**** Tip-Adapter-F's test accuracy: 85.18. ****
+
+Train Epoch: 10 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.84s/it]100%|██████████| 2/2 [00:06<00:00,  2.55s/it]100%|██████████| 2/2 [00:06<00:00,  3.11s/it]
+LR: 0.000422, Acc: 0.9926 (405.0/408), Loss: 0.0242
+**** Tip-Adapter-F's test accuracy: 85.91. ****
+
+Train Epoch: 11 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.83s/it]100%|██████████| 2/2 [00:04<00:00,  1.72s/it]100%|██████████| 2/2 [00:04<00:00,  2.10s/it]
+LR: 0.000345, Acc: 0.9975 (407.0/408), Loss: 0.0205
+**** Tip-Adapter-F's test accuracy: 86.36. ****
+
+Train Epoch: 12 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.74s/it]100%|██████████| 2/2 [00:03<00:00,  1.68s/it]100%|██████████| 2/2 [00:04<00:00,  2.06s/it]
+LR: 0.000273, Acc: 0.9975 (407.0/408), Loss: 0.0179
+**** Tip-Adapter-F's test accuracy: 86.28. ****
+
+Train Epoch: 13 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.51s/it]100%|██████████| 2/2 [00:05<00:00,  2.42s/it]100%|██████████| 2/2 [00:06<00:00,  3.00s/it]
+LR: 0.000206, Acc: 1.0000 (408.0/408), Loss: 0.0179
+**** Tip-Adapter-F's test accuracy: 86.72. ****
+
+Train Epoch: 14 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.73s/it]100%|██████████| 2/2 [00:03<00:00,  1.68s/it]100%|██████████| 2/2 [00:04<00:00,  2.05s/it]
+LR: 0.000146, Acc: 1.0000 (408.0/408), Loss: 0.0104
+**** Tip-Adapter-F's test accuracy: 86.80. ****
+
+Train Epoch: 15 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.76s/it]100%|██████████| 2/2 [00:04<00:00,  1.69s/it]100%|██████████| 2/2 [00:04<00:00,  2.07s/it]
+LR: 0.000095, Acc: 1.0000 (408.0/408), Loss: 0.0095
+**** Tip-Adapter-F's test accuracy: 86.85. ****
+
+Train Epoch: 16 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:04<00:04,  4.47s/it]100%|██████████| 2/2 [00:04<00:00,  1.98s/it]100%|██████████| 2/2 [00:04<00:00,  2.47s/it]
+LR: 0.000054, Acc: 0.9951 (406.0/408), Loss: 0.0160
+**** Tip-Adapter-F's test accuracy: 86.89. ****
+
+Train Epoch: 17 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.17s/it]100%|██████████| 2/2 [00:05<00:00,  2.27s/it]100%|██████████| 2/2 [00:05<00:00,  2.77s/it]
+LR: 0.000024, Acc: 1.0000 (408.0/408), Loss: 0.0088
+**** Tip-Adapter-F's test accuracy: 86.89. ****
+
+Train Epoch: 18 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.79s/it]100%|██████████| 2/2 [00:04<00:00,  1.71s/it]100%|██████████| 2/2 [00:04<00:00,  2.08s/it]
+LR: 0.000006, Acc: 1.0000 (408.0/408), Loss: 0.0100
+**** Tip-Adapter-F's test accuracy: 86.93. ****
+
+Train Epoch: 19 / 20
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:03<00:03,  3.72s/it]100%|██████████| 2/2 [00:03<00:00,  1.67s/it]100%|██████████| 2/2 [00:04<00:00,  2.08s/it]
+/content/CrossSense-CV-Final-Project/third_party/Tip-Adapter/main.py:126: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  adapter.weight = torch.load(cfg['cache_dir'] + "/best_F_" + str(cfg['shots']) + "shots.pt")
+LR: 0.000000, Acc: 1.0000 (408.0/408), Loss: 0.0101
+**** Tip-Adapter-F's test accuracy: 86.93. ****
+
+**** After fine-tuning, Tip-Adapter-F's best test accuracy: 86.93, at epoch: 18. ****
+
+
+-------- Searching hyperparameters on the val set. --------
+New best setting, beta: 0.10, alpha: 0.10; accuracy: 66.81
+New best setting, beta: 0.10, alpha: 2.60; accuracy: 68.52
+New best setting, beta: 0.10, alpha: 5.09; accuracy: 70.36
+New best setting, beta: 0.10, alpha: 7.58; accuracy: 71.71
+New best setting, beta: 0.10, alpha: 10.08; accuracy: 73.30
+New best setting, beta: 0.10, alpha: 12.57; accuracy: 74.40
+New best setting, beta: 0.10, alpha: 15.07; accuracy: 76.18
+New best setting, beta: 0.10, alpha: 17.57; accuracy: 77.46
+New best setting, beta: 0.10, alpha: 20.06; accuracy: 78.81
+New best setting, beta: 0.10, alpha: 22.55; accuracy: 80.22
+New best setting, beta: 0.10, alpha: 25.05; accuracy: 81.63
+New best setting, beta: 0.10, alpha: 27.55; accuracy: 82.49
+New best setting, beta: 0.10, alpha: 30.04; accuracy: 83.16
+New best setting, beta: 0.10, alpha: 32.53; accuracy: 83.65
+New best setting, beta: 0.10, alpha: 35.03; accuracy: 84.63
+New best setting, beta: 0.10, alpha: 37.52; accuracy: 85.18
+New best setting, beta: 0.10, alpha: 40.02; accuracy: 85.61
+New best setting, beta: 0.10, alpha: 42.52; accuracy: 86.28
+New best setting, beta: 0.10, alpha: 45.01; accuracy: 86.34
+New best setting, beta: 0.10, alpha: 47.51; accuracy: 86.71
+New best setting, beta: 0.35, alpha: 15.07; accuracy: 87.51
+New best setting, beta: 0.35, alpha: 17.57; accuracy: 88.24
+New best setting, beta: 0.85, alpha: 7.58; accuracy: 88.36
+New best setting, beta: 1.35, alpha: 5.09; accuracy: 88.49
+New best setting, beta: 2.10, alpha: 2.60; accuracy: 88.67
+New best setting, beta: 2.35, alpha: 2.60; accuracy: 89.10
+
+After searching, the best accuarcy: 89.10.
+
+
+-------- Evaluating on the test set. --------
+**** Tip-Adapter-F's test accuracy: 88.92. ****
+
