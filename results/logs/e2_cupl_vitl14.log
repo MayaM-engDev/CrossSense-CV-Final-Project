@@ -1,0 +1,34 @@
+Submodule path 'third_party/CuPL': checked out '719619c829792ff8f37298266e941b7f077c7f5c'
+Submodule path 'third_party/Tip-Adapter': checked out 'd0e2d6f8c5feb8b6ce937b757810761f7155d4d5'
+Loading CLIP ViT-L/14 on cuda...
+Loading Flowers102 official test split from 'DATA'...
+Mapped all 102 Flowers102 classes to CuPL prompt keys.
+
+Building standard CLIP zero-shot classifier...
+
+Building CuPL zero-shot classifier...
+
+=== Experiment E2: Flowers102 Official Test Split (ViT-L/14) ===
+CLIP zero-shot | Top-1: 79.20% | Mean-per-class: 79.34% | Paper target: 78.53% (Top-1 diff: +0.67%)
+CuPL           | Top-1: 80.79% | Mean-per-class: 80.23% | Paper target: 79.67% (Top-1 diff: +1.12%)
+CuPL vs Standard gain | Top-1: +1.59% | Mean-per-class: +0.89%
+
+Saved results to results/cupl_official.csv
+=== CSV Content ===
+dataset,backbone,protocol,method,shots,accuracy
+Flowers102,ViT-L/14,official_test,CLIP zero-shot,0,79.20
+Flowers102,ViT-L/14,official_test,CuPL,0,80.79
+Cloning into 'CrossSense-CV-Final-Project'...
+Submodule 'third_party/CuPL' (https://github.com/sarahpratt/CuPL) registered for path 'third_party/CuPL'
+Submodule 'third_party/Tip-Adapter' (https://github.com/gaopengcuhk/Tip-Adapter) registered for path 'third_party/Tip-Adapter'
+Cloning into '/content/CrossSense-CV-Final-Project/third_party/CuPL'...
+Cloning into '/content/CrossSense-CV-Final-Project/third_party/Tip-Adapter'...
+100%|███████████████████████████████████████| 890M/890M [00:19<00:00, 46.9MiB/s]
+/usr/local/lib/python3.13/dist-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+100%|██████████| 345M/345M [00:10<00:00, 31.6MB/s]
+100%|██████████| 502/502 [00:00<00:00, 2.29MB/s]
+100%|██████████| 15.0k/15.0k [00:00<00:00, 50.8MB/s]
+Extracting Flowers102 test features: 100%|██████████| 97/97 [01:13<00:00,  1.33it/s]
+Encoding text prompts: 100%|██████████| 102/102 [00:01<00:00, 76.43it/s]
+Encoding text prompts: 100%|██████████| 102/102 [00:02<00:00, 40.59it/s]
