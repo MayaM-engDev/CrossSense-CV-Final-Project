@@ -1,0 +1,11 @@
+dataset,backbone,protocol,method,shots,accuracy
+Caltech101,RN50,paper_split,Tip-Adapter-F,1,89.57
+Caltech101,RN50,paper_split,Tip-Adapter-F,2,90.14
+Caltech101,RN50,paper_split,Tip-Adapter-F,4,91.03
+Caltech101,RN50,paper_split,Tip-Adapter-F,8,92.45
+Caltech101,RN50,paper_split,Tip-Adapter-F,16,93.02
+Flowers102,RN50,paper_split,Tip-Adapter-F,1,79.37
+Flowers102,RN50,paper_split,Tip-Adapter-F,2,82.79
+Flowers102,RN50,paper_split,Tip-Adapter-F,4,88.92
+Flowers102,RN50,paper_split,Tip-Adapter-F,8,91.88
+Flowers102,RN50,paper_split,Tip-Adapter-F,16,93.95
