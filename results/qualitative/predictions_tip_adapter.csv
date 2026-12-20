@@ -1,0 +1,2464 @@
+index,true_label,predicted_label,confidence,correct
+0,passion flower,passion flower,1.0,True
+1,passion flower,passion flower,0.7816638946533203,True
+2,passion flower,passion flower,1.0,True
+3,passion flower,passion flower,0.9999947547912598,True
+4,passion flower,passion flower,1.0,True
+5,passion flower,passion flower,0.9997870326042175,True
+6,passion flower,passion flower,1.0,True
+7,passion flower,passion flower,0.9979838132858276,True
+8,passion flower,clematis,0.9195386171340942,False
+9,passion flower,passion flower,1.0,True
+10,passion flower,passion flower,0.9999996423721313,True
+11,passion flower,passion flower,1.0,True
+12,passion flower,passion flower,0.9997128844261169,True
+13,passion flower,passion flower,1.0,True
+14,passion flower,passion flower,0.9999909400939941,True
+15,passion flower,passion flower,1.0,True
+16,passion flower,passion flower,0.9944018721580505,True
+17,passion flower,passion flower,1.0,True
+18,passion flower,passion flower,0.9955659508705139,True
+19,passion flower,passion flower,0.9904987215995789,True
+20,passion flower,passion flower,0.9999979734420776,True
+21,passion flower,passion flower,0.9999880790710449,True
+22,passion flower,clematis,0.5311566591262817,False
+23,passion flower,passion flower,0.9982089996337891,True
+24,passion flower,clematis,0.9999819993972778,False
+25,passion flower,passion flower,1.0,True
+26,passion flower,passion flower,1.0,True
+27,passion flower,passion flower,1.0,True
+28,passion flower,great masterwort,0.5724337697029114,False
+29,passion flower,passion flower,0.9999997615814209,True
+30,passion flower,passion flower,1.0,True
+31,passion flower,passion flower,1.0,True
+32,passion flower,passion flower,1.0,True
+33,passion flower,passion flower,0.9999980926513672,True
+34,passion flower,passion flower,0.9581500887870789,True
+35,passion flower,passion flower,1.0,True
+36,passion flower,passion flower,0.9999790191650391,True
+37,passion flower,passion flower,1.0,True
+38,passion flower,passion flower,0.9999996423721313,True
+39,passion flower,passion flower,0.9999985694885254,True
+40,passion flower,passion flower,0.9999769926071167,True
+41,passion flower,passion flower,0.9999998807907104,True
+42,passion flower,passion flower,1.0,True
+43,passion flower,passion flower,0.9999700784683228,True
+44,passion flower,passion flower,1.0,True
+45,passion flower,passion flower,0.9999997615814209,True
+46,passion flower,passion flower,0.9999998807907104,True
+47,passion flower,passion flower,0.9159507751464844,True
+48,passion flower,passion flower,0.9999988079071045,True
+49,passion flower,passion flower,1.0,True
+50,passion flower,passion flower,0.9999794960021973,True
+51,passion flower,passion flower,1.0,True
+52,passion flower,passion flower,1.0,True
+53,passion flower,passion flower,0.9998741149902344,True
+54,passion flower,passion flower,1.0,True
+55,passion flower,passion flower,1.0,True
+56,passion flower,passion flower,1.0,True
+57,passion flower,passion flower,1.0,True
+58,passion flower,passion flower,0.998393714427948,True
+59,passion flower,passion flower,1.0,True
+60,passion flower,passion flower,1.0,True
+61,passion flower,passion flower,1.0,True
+62,passion flower,passion flower,0.6001871228218079,True
+63,passion flower,passion flower,0.9732252359390259,True
+64,passion flower,passion flower,1.0,True
+65,passion flower,passion flower,1.0,True
+66,passion flower,passion flower,0.9999938011169434,True
+67,passion flower,passion flower,1.0,True
+68,passion flower,passion flower,1.0,True
+69,passion flower,passion flower,1.0,True
+70,passion flower,passion flower,1.0,True
+71,passion flower,passion flower,0.9999798536300659,True
+72,passion flower,passion flower,0.9999996423721313,True
+73,passion flower,passion flower,0.9999924898147583,True
+74,passion flower,passion flower,0.999998927116394,True
+75,water lily,water lily,1.0,True
+76,water lily,lotus,0.637030839920044,False
+77,water lily,water lily,1.0,True
+78,water lily,water lily,0.9999997615814209,True
+79,water lily,water lily,1.0,True
+80,water lily,water lily,0.999998927116394,True
+81,water lily,water lily,1.0,True
+82,water lily,water lily,1.0,True
+83,water lily,water lily,1.0,True
+84,water lily,water lily,0.9978843331336975,True
+85,water lily,water lily,1.0,True
+86,water lily,water lily,1.0,True
+87,water lily,water lily,1.0,True
+88,water lily,water lily,1.0,True
+89,water lily,lotus,0.8872045874595642,False
+90,water lily,water lily,1.0,True
+91,water lily,water lily,0.9999998807907104,True
+92,water lily,water lily,0.9980732202529907,True
+93,water lily,water lily,1.0,True
+94,water lily,lotus,0.9935117363929749,False
+95,water lily,water lily,0.9979491829872131,True
+96,water lily,water lily,0.9984021782875061,True
+97,water lily,water lily,0.999749481678009,True
+98,water lily,water lily,0.7057850360870361,True
+99,water lily,water lily,0.9966678023338318,True
+100,water lily,water lily,1.0,True
+101,water lily,water lily,1.0,True
+102,water lily,water lily,1.0,True
+103,water lily,water lily,1.0,True
+104,water lily,water lily,0.7549149990081787,True
+105,water lily,water lily,1.0,True
+106,water lily,water lily,0.9999984502792358,True
+107,water lily,lotus,0.9944451451301575,False
+108,water lily,water lily,0.9996646642684937,True
+109,water lily,water lily,1.0,True
+110,water lily,water lily,1.0,True
+111,water lily,water lily,0.9669135212898254,True
+112,water lily,water lily,1.0,True
+113,water lily,water lily,1.0,True
+114,water lily,water lily,1.0,True
+115,water lily,water lily,0.9999995231628418,True
+116,water lily,water lily,0.9796676635742188,True
+117,water lily,water lily,1.0,True
+118,water lily,lotus,0.8817747235298157,False
+119,water lily,water lily,1.0,True
+120,water lily,water lily,1.0,True
+121,water lily,water lily,1.0,True
+122,water lily,water lily,1.0,True
+123,water lily,water lily,1.0,True
+124,water lily,water lily,1.0,True
+125,water lily,water lily,1.0,True
+126,water lily,water lily,1.0,True
+127,water lily,water lily,1.0,True
+128,water lily,water lily,1.0,True
+129,water lily,water lily,0.9999274015426636,True
+130,water lily,water lily,1.0,True
+131,water lily,water lily,1.0,True
+132,water lily,water lily,1.0,True
+133,cyclamen,cyclamen,0.7320752143859863,True
+134,cyclamen,cyclamen,0.9999939203262329,True
+135,cyclamen,giant white arum lily,0.8421362638473511,False
+136,cyclamen,cyclamen,0.9870291948318481,True
+137,cyclamen,cyclamen,0.540155291557312,True
+138,cyclamen,cyclamen,0.999990701675415,True
+139,cyclamen,rose,0.9490361213684082,False
+140,cyclamen,cyclamen,0.7057778239250183,True
+141,cyclamen,cyclamen,0.994014322757721,True
+142,cyclamen,cyclamen,1.0,True
+143,cyclamen,cyclamen,0.9999998807907104,True
+144,cyclamen,cyclamen,0.9974416494369507,True
+145,cyclamen,cyclamen,0.9996403455734253,True
+146,cyclamen,cyclamen,0.7309764623641968,True
+147,cyclamen,cyclamen,0.9792563915252686,True
+148,cyclamen,cyclamen,0.9999854564666748,True
+149,cyclamen,cyclamen,0.9511039853096008,True
+150,cyclamen,rose,0.9999274015426636,False
+151,cyclamen,cyclamen,0.5798812508583069,True
+152,cyclamen,cyclamen,0.9510798454284668,True
+153,cyclamen,siam tulip,0.5263190865516663,False
+154,cyclamen,cyclamen,0.9905872941017151,True
+155,cyclamen,cyclamen,0.9999505281448364,True
+156,cyclamen,cyclamen,0.9998683929443359,True
+157,cyclamen,cyclamen,0.9993442893028259,True
+158,cyclamen,cyclamen,0.7987750768661499,True
+159,cyclamen,cyclamen,1.0,True
+160,cyclamen,cyclamen,0.9999998807907104,True
+161,cyclamen,cyclamen,0.7317888140678406,True
+162,cyclamen,cyclamen,1.0,True
+163,cyclamen,cyclamen,1.0,True
+164,cyclamen,cyclamen,0.9997997879981995,True
+165,cyclamen,cyclamen,0.9999419450759888,True
+166,cyclamen,siam tulip,0.9968001842498779,False
+167,cyclamen,cyclamen,0.9999958276748657,True
+168,cyclamen,cyclamen,0.9999995231628418,True
+169,cyclamen,cyclamen,0.9799684286117554,True
+170,cyclamen,cyclamen,0.1611720323562622,True
+171,cyclamen,cyclamen,0.9986503720283508,True
+172,cyclamen,cyclamen,1.0,True
+173,cyclamen,cyclamen,0.9989526271820068,True
+174,cyclamen,magnolia,0.8982329964637756,False
+175,cyclamen,magnolia,0.6335969567298889,False
+176,cyclamen,cyclamen,1.0,True
+177,cyclamen,cyclamen,1.0,True
+178,cyclamen,cyclamen,0.9075735807418823,True
+179,watercress,tree mallow,0.8326343894004822,False
+180,watercress,watercress,0.9586033821105957,True
+181,watercress,watercress,1.0,True
+182,watercress,watercress,0.6268252730369568,True
+183,watercress,watercress,0.9999889135360718,True
+184,watercress,watercress,0.5324831604957581,True
+185,watercress,watercress,0.998275637626648,True
+186,watercress,hibiscus,0.9810201525688171,False
+187,watercress,petunia,0.6223328709602356,False
+188,watercress,watercress,1.0,True
+189,watercress,watercress,0.9996683597564697,True
+190,watercress,hibiscus,0.9667475819587708,False
+191,watercress,watercress,0.9358558058738708,True
+192,watercress,watercress,1.0,True
+193,watercress,hibiscus,0.8943241238594055,False
+194,watercress,watercress,1.0,True
+195,watercress,watercress,0.9999996423721313,True
+196,watercress,bishop of llandaff,0.4579485356807709,False
+197,watercress,watercress,0.9990156888961792,True
+198,watercress,watercress,1.0,True
+199,watercress,watercress,0.9706868529319763,True
+200,watercress,watercress,0.9685204029083252,True
+201,watercress,hibiscus,0.4891030788421631,False
+202,watercress,watercress,0.9999998807907104,True
+203,watercress,watercress,1.0,True
+204,watercress,watercress,0.9989984631538391,True
+205,watercress,watercress,0.9999526739120483,True
+206,watercress,watercress,0.9999998807907104,True
+207,watercress,watercress,1.0,True
+208,watercress,watercress,0.9965165853500366,True
+209,watercress,watercress,1.0,True
+210,watercress,hibiscus,0.8676855564117432,False
+211,watercress,watercress,0.8588159680366516,True
+212,watercress,watercress,1.0,True
+213,watercress,hibiscus,0.99998939037323,False
+214,watercress,geranium,0.9659546613693237,False
+215,watercress,wild pansy,0.9951983094215393,False
+216,watercress,watercress,0.9999426603317261,True
+217,watercress,watercress,1.0,True
+218,watercress,watercress,0.9999964237213135,True
+219,watercress,watercress,0.980459988117218,True
+220,watercress,watercress,1.0,True
+221,watercress,watercress,0.6367405652999878,True
+222,watercress,hibiscus,0.686087429523468,False
+223,watercress,primula,0.6591988801956177,False
+224,watercress,watercress,0.999767005443573,True
+225,watercress,watercress,0.9998113512992859,True
+226,watercress,watercress,0.9998793601989746,True
+227,watercress,watercress,1.0,True
+228,watercress,watercress,1.0,True
+229,watercress,watercress,0.9999998807907104,True
+230,watercress,wallflower,0.771842360496521,False
+231,watercress,watercress,0.9995067119598389,True
+232,watercress,watercress,1.0,True
+233,watercress,watercress,1.0,True
+234,frangipani,frangipani,1.0,True
+235,frangipani,frangipani,1.0,True
+236,frangipani,frangipani,1.0,True
+237,frangipani,frangipani,1.0,True
+238,frangipani,frangipani,1.0,True
+239,frangipani,frangipani,0.9999387264251709,True
+240,frangipani,frangipani,1.0,True
+241,frangipani,frangipani,1.0,True
+242,frangipani,frangipani,1.0,True
+243,frangipani,frangipani,1.0,True
+244,frangipani,frangipani,1.0,True
+245,frangipani,frangipani,1.0,True
+246,frangipani,frangipani,1.0,True
+247,frangipani,frangipani,1.0,True
+248,frangipani,frangipani,1.0,True
+249,frangipani,frangipani,1.0,True
+250,frangipani,frangipani,1.0,True
+251,frangipani,frangipani,1.0,True
+252,frangipani,frangipani,1.0,True
+253,frangipani,frangipani,1.0,True
+254,frangipani,frangipani,1.0,True
+255,frangipani,frangipani,1.0,True
+256,frangipani,frangipani,0.995928943157196,True
+257,frangipani,frangipani,1.0,True
+258,frangipani,frangipani,1.0,True
+259,frangipani,frangipani,1.0,True
+260,frangipani,rose,0.8630985021591187,False
+261,frangipani,frangipani,1.0,True
+262,frangipani,frangipani,1.0,True
+263,frangipani,frangipani,1.0,True
+264,frangipani,frangipani,1.0,True
+265,frangipani,frangipani,0.9999997615814209,True
+266,frangipani,frangipani,1.0,True
+267,frangipani,frangipani,1.0,True
+268,frangipani,frangipani,1.0,True
+269,frangipani,frangipani,1.0,True
+270,frangipani,frangipani,1.0,True
+271,frangipani,frangipani,1.0,True
+272,frangipani,frangipani,1.0,True
+273,frangipani,frangipani,1.0,True
+274,frangipani,frangipani,1.0,True
+275,frangipani,frangipani,1.0,True
+276,frangipani,frangipani,1.0,True
+277,frangipani,frangipani,1.0,True
+278,frangipani,frangipani,1.0,True
+279,frangipani,frangipani,1.0,True
+280,frangipani,frangipani,1.0,True
+281,frangipani,frangipani,0.999996542930603,True
+282,frangipani,frangipani,1.0,True
+283,frangipani,frangipani,1.0,True
+284,wallflower,wallflower,1.0,True
+285,wallflower,wallflower,1.0,True
+286,wallflower,wallflower,1.0,True
+287,wallflower,wallflower,1.0,True
+288,wallflower,wallflower,1.0,True
+289,wallflower,californian poppy,0.7879309058189392,False
+290,wallflower,wallflower,1.0,True
+291,wallflower,wallflower,1.0,True
+292,wallflower,wallflower,0.9999996423721313,True
+293,wallflower,wallflower,1.0,True
+294,wallflower,wallflower,1.0,True
+295,wallflower,wallflower,1.0,True
+296,wallflower,wallflower,1.0,True
+297,wallflower,wallflower,1.0,True
+298,wallflower,wallflower,1.0,True
+299,wallflower,wallflower,0.9999994039535522,True
+300,wallflower,wallflower,1.0,True
+301,wallflower,wallflower,0.9999971389770508,True
+302,wallflower,wallflower,1.0,True
+303,wallflower,wallflower,1.0,True
+304,wallflower,wallflower,1.0,True
+305,wallflower,wallflower,0.9997040629386902,True
+306,wallflower,wallflower,1.0,True
+307,wallflower,wallflower,1.0,True
+308,wallflower,wallflower,1.0,True
+309,wallflower,wallflower,1.0,True
+310,wallflower,wallflower,1.0,True
+311,wallflower,wallflower,1.0,True
+312,wallflower,wallflower,1.0,True
+313,wallflower,wallflower,1.0,True
+314,wallflower,wallflower,1.0,True
+315,wallflower,wallflower,1.0,True
+316,wallflower,wallflower,1.0,True
+317,wallflower,wallflower,1.0,True
+318,wallflower,wallflower,1.0,True
+319,wallflower,wallflower,1.0,True
+320,wallflower,wallflower,1.0,True
+321,wallflower,wallflower,1.0,True
+322,wallflower,wallflower,1.0,True
+323,wallflower,wallflower,1.0,True
+324,wallflower,wallflower,1.0,True
+325,wallflower,wallflower,1.0,True
+326,wallflower,wallflower,1.0,True
+327,wallflower,wallflower,1.0,True
+328,wallflower,wallflower,1.0,True
+329,wallflower,wallflower,1.0,True
+330,wallflower,wallflower,1.0,True
+331,wallflower,wallflower,1.0,True
+332,wallflower,wallflower,1.0,True
+333,wallflower,wallflower,1.0,True
+334,wallflower,wallflower,1.0,True
+335,wallflower,wallflower,1.0,True
+336,wallflower,wallflower,1.0,True
+337,wallflower,wallflower,0.9999998807907104,True
+338,wallflower,wallflower,1.0,True
+339,wallflower,wallflower,1.0,True
+340,wallflower,wallflower,1.0,True
+341,wallflower,wallflower,1.0,True
+342,wallflower,wallflower,1.0,True
+343,rose,rose,1.0,True
+344,rose,rose,1.0,True
+345,rose,rose,0.9994590878486633,True
+346,rose,rose,1.0,True
+347,rose,rose,0.9999994039535522,True
+348,rose,rose,1.0,True
+349,rose,rose,1.0,True
+350,rose,rose,0.9997745156288147,True
+351,rose,rose,1.0,True
+352,rose,rose,0.9962649941444397,True
+353,rose,rose,1.0,True
+354,rose,rose,1.0,True
+355,rose,buttercup,0.3673631548881531,False
+356,rose,rose,0.9999983310699463,True
+357,rose,rose,0.9999986886978149,True
+358,rose,rose,1.0,True
+359,rose,rose,1.0,True
+360,rose,rose,1.0,True
+361,rose,rose,1.0,True
+362,rose,rose,1.0,True
+363,rose,rose,0.9999998807907104,True
+364,rose,rose,1.0,True
+365,rose,rose,0.9999336004257202,True
+366,rose,rose,0.9999916553497314,True
+367,rose,rose,1.0,True
+368,rose,rose,1.0,True
+369,rose,rose,1.0,True
+370,rose,rose,1.0,True
+371,rose,rose,1.0,True
+372,rose,rose,0.9999560117721558,True
+373,rose,rose,0.9784723520278931,True
+374,rose,rose,1.0,True
+375,rose,rose,1.0,True
+376,rose,rose,1.0,True
+377,rose,rose,0.9999614953994751,True
+378,rose,rose,1.0,True
+379,rose,rose,0.7098702788352966,True
+380,rose,rose,0.9999822378158569,True
+381,rose,rose,0.9999830722808838,True
+382,rose,rose,0.9994962215423584,True
+383,rose,rose,1.0,True
+384,rose,rose,1.0,True
+385,rose,rose,1.0,True
+386,rose,rose,1.0,True
+387,rose,rose,1.0,True
+388,rose,rose,1.0,True
+389,rose,rose,1.0,True
+390,rose,rose,1.0,True
+391,rose,rose,1.0,True
+392,rose,rose,1.0,True
+393,rose,rose,1.0,True
+394,petunia,petunia,0.9999992847442627,True
+395,petunia,petunia,0.9999556541442871,True
+396,petunia,petunia,0.9983626008033752,True
+397,petunia,petunia,0.9956427812576294,True
+398,petunia,silverbush,0.8558471202850342,False
+399,petunia,petunia,1.0,True
+400,petunia,petunia,0.8057767152786255,True
+401,petunia,petunia,0.999815046787262,True
+402,petunia,petunia,0.9479342699050903,True
+403,petunia,petunia,0.9943321943283081,True
+404,petunia,petunia,0.9978060126304626,True
+405,petunia,petunia,1.0,True
+406,petunia,petunia,0.9995139837265015,True
+407,petunia,tree mallow,0.91093510389328,False
+408,petunia,petunia,1.0,True
+409,petunia,petunia,0.9998698234558105,True
+410,petunia,petunia,0.999996542930603,True
+411,petunia,petunia,0.9948424696922302,True
+412,petunia,petunia,0.9967092275619507,True
+413,petunia,petunia,0.9933508038520813,True
+414,petunia,sweet william,0.9994088411331177,False
+415,petunia,petunia,0.9962071180343628,True
+416,petunia,petunia,1.0,True
+417,petunia,petunia,0.9998756647109985,True
+418,petunia,petunia,0.9994805455207825,True
+419,petunia,silverbush,0.6809172630310059,False
+420,petunia,petunia,0.9969706535339355,True
+421,petunia,petunia,0.9949052333831787,True
+422,petunia,petunia,0.9991394281387329,True
+423,petunia,petunia,0.6951762437820435,True
+424,petunia,petunia,0.999998927116394,True
+425,petunia,silverbush,0.9845442175865173,False
+426,petunia,petunia,0.9212918281555176,True
+427,petunia,petunia,0.9979156851768494,True
+428,petunia,geranium,0.7178194522857666,False
+429,petunia,petunia,0.9971355199813843,True
+430,petunia,petunia,0.9997860789299011,True
+431,petunia,petunia,0.9999986886978149,True
+432,petunia,petunia,0.9991418123245239,True
+433,petunia,petunia,0.9967605471611023,True
+434,petunia,petunia,0.9989683628082275,True
+435,petunia,petunia,1.0,True
+436,petunia,petunia,0.9999709129333496,True
+437,petunia,petunia,0.9999998807907104,True
+438,petunia,petunia,0.9815719127655029,True
+439,petunia,petunia,1.0,True
+440,petunia,hibiscus,0.982953667640686,False
+441,petunia,petunia,0.9999966621398926,True
+442,petunia,petunia,0.9999995231628418,True
+443,petunia,petunia,1.0,True
+444,petunia,petunia,0.5175809860229492,True
+445,petunia,petunia,0.6901929974555969,True
+446,petunia,petunia,0.9999821186065674,True
+447,petunia,petunia,0.9999959468841553,True
+448,petunia,petunia,0.9999991655349731,True
+449,petunia,petunia,0.9998550415039062,True
+450,petunia,petunia,0.9999951124191284,True
+451,petunia,petunia,1.0,True
+452,petunia,petunia,1.0,True
+453,petunia,petunia,0.999998927116394,True
+454,petunia,petunia,0.9999980926513672,True
+455,petunia,petunia,0.9999929666519165,True
+456,petunia,petunia,0.9999158382415771,True
+457,petunia,petunia,0.9443097710609436,True
+458,petunia,petunia,0.999954342842102,True
+459,petunia,silverbush,1.0,False
+460,petunia,petunia,0.9870011806488037,True
+461,petunia,petunia,0.8985686898231506,True
+462,petunia,petunia,0.9999938011169434,True
+463,petunia,petunia,0.999903678894043,True
+464,petunia,petunia,0.9998788833618164,True
+465,petunia,petunia,1.0,True
+466,petunia,petunia,0.27821141481399536,True
+467,petunia,petunia,0.9985721111297607,True
+468,petunia,canterbury bells,0.960142970085144,False
+469,petunia,petunia,0.9959242343902588,True
+470,petunia,petunia,0.9870948195457458,True
+471,poinsettia,poinsettia,1.0,True
+472,poinsettia,poinsettia,1.0,True
+473,poinsettia,poinsettia,1.0,True
+474,poinsettia,poinsettia,1.0,True
+475,poinsettia,poinsettia,0.9999904632568359,True
+476,poinsettia,poinsettia,1.0,True
+477,poinsettia,poinsettia,1.0,True
+478,poinsettia,poinsettia,1.0,True
+479,poinsettia,poinsettia,1.0,True
+480,poinsettia,poinsettia,0.9999681711196899,True
+481,poinsettia,poinsettia,1.0,True
+482,poinsettia,poinsettia,1.0,True
+483,poinsettia,poinsettia,1.0,True
+484,poinsettia,poinsettia,1.0,True
+485,poinsettia,poinsettia,1.0,True
+486,poinsettia,poinsettia,1.0,True
+487,poinsettia,poinsettia,0.999538779258728,True
+488,poinsettia,poinsettia,1.0,True
+489,poinsettia,poinsettia,1.0,True
+490,poinsettia,poinsettia,1.0,True
+491,poinsettia,poinsettia,1.0,True
+492,poinsettia,poinsettia,0.9999803304672241,True
+493,poinsettia,poinsettia,0.997670590877533,True
+494,poinsettia,poinsettia,1.0,True
+495,poinsettia,poinsettia,0.9976319074630737,True
+496,poinsettia,poinsettia,1.0,True
+497,poinsettia,poinsettia,1.0,True
+498,poinsettia,poinsettia,1.0,True
+499,clematis,clematis,1.0,True
+500,clematis,clematis,0.9981474876403809,True
+501,clematis,clematis,0.9840907454490662,True
+502,clematis,clematis,0.9999982118606567,True
+503,clematis,clematis,0.9998868703842163,True
+504,clematis,clematis,0.9995146989822388,True
+505,clematis,clematis,0.9999997615814209,True
+506,clematis,clematis,1.0,True
+507,clematis,clematis,0.5849515199661255,True
+508,clematis,clematis,0.9999427795410156,True
+509,clematis,clematis,0.9751473069190979,True
+510,clematis,clematis,0.9956052899360657,True
+511,clematis,clematis,0.9886682629585266,True
+512,clematis,clematis,0.9999969005584717,True
+513,clematis,clematis,0.9999998807907104,True
+514,clematis,clematis,0.9991251826286316,True
+515,clematis,clematis,0.9999642372131348,True
+516,clematis,clematis,1.0,True
+517,clematis,clematis,0.9999998807907104,True
+518,clematis,clematis,0.9995379447937012,True
+519,clematis,clematis,0.9999998807907104,True
+520,clematis,clematis,0.999864935874939,True
+521,clematis,clematis,0.999998927116394,True
+522,clematis,clematis,0.9984222650527954,True
+523,clematis,clematis,0.9972178936004639,True
+524,clematis,clematis,0.9999837875366211,True
+525,clematis,clematis,0.9907659292221069,True
+526,clematis,clematis,1.0,True
+527,clematis,clematis,0.9999008178710938,True
+528,clematis,clematis,0.999756395816803,True
+529,clematis,clematis,0.9771597981452942,True
+530,clematis,clematis,0.9999253749847412,True
+531,clematis,clematis,0.9998360872268677,True
+532,clematis,clematis,0.9184618592262268,True
+533,hibiscus,hibiscus,0.999868631362915,True
+534,hibiscus,hibiscus,1.0,True
+535,hibiscus,hibiscus,0.9999998807907104,True
+536,hibiscus,hibiscus,0.6219597458839417,True
+537,hibiscus,hibiscus,1.0,True
+538,hibiscus,hibiscus,0.9978172779083252,True
+539,hibiscus,hibiscus,0.9999998807907104,True
+540,hibiscus,hibiscus,1.0,True
+541,hibiscus,hibiscus,0.9999997615814209,True
+542,hibiscus,hibiscus,1.0,True
+543,hibiscus,hibiscus,1.0,True
+544,hibiscus,hibiscus,1.0,True
+545,hibiscus,hibiscus,0.9984980821609497,True
+546,hibiscus,hibiscus,0.9955204725265503,True
+547,hibiscus,watercress,0.9999940395355225,False
+548,hibiscus,hibiscus,1.0,True
+549,hibiscus,hibiscus,1.0,True
+550,hibiscus,hibiscus,0.7984429597854614,True
+551,hibiscus,hibiscus,1.0,True
+552,hibiscus,hibiscus,0.9999854564666748,True
+553,hibiscus,hibiscus,1.0,True
+554,hibiscus,hibiscus,0.9999743700027466,True
+555,hibiscus,hibiscus,1.0,True
+556,hibiscus,hibiscus,0.9995373487472534,True
+557,hibiscus,hibiscus,1.0,True
+558,hibiscus,tree mallow,0.8304881453514099,False
+559,hibiscus,hibiscus,1.0,True
+560,hibiscus,hibiscus,1.0,True
+561,hibiscus,hibiscus,0.9999972581863403,True
+562,hibiscus,hibiscus,0.9998902082443237,True
+563,hibiscus,tree mallow,0.9986153841018677,False
+564,hibiscus,hibiscus,0.9999994039535522,True
+565,hibiscus,hibiscus,0.997853696346283,True
+566,hibiscus,hibiscus,1.0,True
+567,hibiscus,hibiscus,0.9845752716064453,True
+568,hibiscus,hibiscus,0.9977967739105225,True
+569,hibiscus,hibiscus,1.0,True
+570,hibiscus,hibiscus,0.9961754083633423,True
+571,hibiscus,hibiscus,1.0,True
+572,lotus,lotus,1.0,True
+573,lotus,lotus,1.0,True
+574,lotus,camellia,0.5129653811454773,False
+575,lotus,lotus,1.0,True
+576,lotus,lotus,1.0,True
+577,lotus,lotus,1.0,True
+578,lotus,lotus,0.999997615814209,True
+579,lotus,water lily,0.9790357351303101,False
+580,lotus,lotus,1.0,True
+581,lotus,lotus,1.0,True
+582,lotus,lotus,0.9999995231628418,True
+583,lotus,lotus,0.9999971389770508,True
+584,lotus,lotus,1.0,True
+585,lotus,lotus,1.0,True
+586,lotus,lotus,1.0,True
+587,lotus,lotus,0.9999724626541138,True
+588,lotus,lotus,1.0,True
+589,lotus,lotus,1.0,True
+590,lotus,lotus,1.0,True
+591,lotus,lotus,0.9999798536300659,True
+592,lotus,lotus,1.0,True
+593,lotus,lotus,1.0,True
+594,lotus,lotus,1.0,True
+595,lotus,lotus,1.0,True
+596,lotus,lotus,1.0,True
+597,lotus,lotus,1.0,True
+598,lotus,lotus,1.0,True
+599,lotus,lotus,1.0,True
+600,lotus,lotus,0.999650239944458,True
+601,lotus,lotus,1.0,True
+602,lotus,lotus,0.9999998807907104,True
+603,lotus,lotus,1.0,True
+604,lotus,lotus,1.0,True
+605,lotus,lotus,0.9669140577316284,True
+606,lotus,lotus,1.0,True
+607,lotus,frangipani,0.9998500347137451,False
+608,lotus,lotus,1.0,True
+609,lotus,lotus,1.0,True
+610,lotus,lotus,1.0,True
+611,lotus,lotus,1.0,True
+612,lotus,lotus,1.0,True
+613,lotus,lotus,1.0,True
+614,anthurium,anthurium,0.9993027448654175,True
+615,anthurium,anthurium,0.4583933651447296,True
+616,anthurium,anthurium,0.9881951808929443,True
+617,anthurium,anthurium,0.9999933242797852,True
+618,anthurium,anthurium,0.9998888969421387,True
+619,anthurium,anthurium,0.9962051510810852,True
+620,anthurium,anthurium,0.9983283877372742,True
+621,anthurium,anthurium,0.999935507774353,True
+622,anthurium,anthurium,1.0,True
+623,anthurium,anthurium,0.9995860457420349,True
+624,anthurium,anthurium,0.9999855756759644,True
+625,anthurium,anthurium,0.9999998807907104,True
+626,anthurium,anthurium,0.9999997615814209,True
+627,anthurium,anthurium,0.9999947547912598,True
+628,anthurium,anthurium,0.5691356062889099,True
+629,anthurium,anthurium,0.9999995231628418,True
+630,anthurium,anthurium,0.9951428174972534,True
+631,anthurium,anthurium,0.9999932050704956,True
+632,anthurium,anthurium,0.9991570711135864,True
+633,anthurium,anthurium,0.9999998807907104,True
+634,anthurium,anthurium,0.9954383969306946,True
+635,anthurium,anthurium,0.9999947547912598,True
+636,anthurium,anthurium,0.9999613761901855,True
+637,anthurium,anthurium,0.9999445676803589,True
+638,anthurium,anthurium,1.0,True
+639,anthurium,anthurium,0.9999655485153198,True
+640,anthurium,anthurium,0.9999417066574097,True
+641,anthurium,anthurium,0.9994008541107178,True
+642,anthurium,anthurium,0.9980284571647644,True
+643,anthurium,anthurium,1.0,True
+644,anthurium,anthurium,0.9974543452262878,True
+645,anthurium,anthurium,0.9999996423721313,True
+646,thorn apple,thorn apple,1.0,True
+647,thorn apple,thorn apple,0.9759012460708618,True
+648,thorn apple,thorn apple,1.0,True
+649,thorn apple,rose,0.3630123436450958,False
+650,thorn apple,thorn apple,1.0,True
+651,thorn apple,thorn apple,0.9999830722808838,True
+652,thorn apple,thorn apple,1.0,True
+653,thorn apple,thorn apple,1.0,True
+654,thorn apple,thorn apple,0.9725127220153809,True
+655,thorn apple,thorn apple,1.0,True
+656,thorn apple,thorn apple,1.0,True
+657,thorn apple,thorn apple,1.0,True
+658,thorn apple,thorn apple,0.9998394250869751,True
+659,thorn apple,giant white arum lily,0.9678657054901123,False
+660,thorn apple,thorn apple,1.0,True
+661,thorn apple,thorn apple,0.9920422434806824,True
+662,thorn apple,thorn apple,1.0,True
+663,thorn apple,thorn apple,0.9995573163032532,True
+664,thorn apple,thorn apple,1.0,True
+665,thorn apple,thorn apple,1.0,True
+666,thorn apple,thorn apple,0.9999915361404419,True
+667,thorn apple,thorn apple,1.0,True
+668,thorn apple,thorn apple,0.9759560823440552,True
+669,thorn apple,thorn apple,0.859963595867157,True
+670,thorn apple,thorn apple,0.9999948740005493,True
+671,thorn apple,thorn apple,0.9995806813240051,True
+672,thorn apple,thorn apple,0.9988017082214355,True
+673,thorn apple,thorn apple,0.9999985694885254,True
+674,thorn apple,thorn apple,0.9997987151145935,True
+675,thorn apple,thorn apple,0.9364405274391174,True
+676,thorn apple,thorn apple,1.0,True
+677,thorn apple,thorn apple,1.0,True
+678,thorn apple,thorn apple,0.9613402485847473,True
+679,thorn apple,thorn apple,0.9989190101623535,True
+680,thorn apple,thorn apple,0.9995797276496887,True
+681,thorn apple,thorn apple,0.7123734951019287,True
+682,barbeton daisy,blanket flower,0.9502003192901611,False
+683,barbeton daisy,english marigold,0.9648450613021851,False
+684,barbeton daisy,oxeye daisy,0.9066202640533447,False
+685,barbeton daisy,barbeton daisy,0.9998842477798462,True
+686,barbeton daisy,osteospermum,0.9999880790710449,False
+687,barbeton daisy,pink-yellow dahlia,0.9890124797821045,False
+688,barbeton daisy,black-eyed susan,0.7523147463798523,False
+689,barbeton daisy,barbeton daisy,0.9572216272354126,True
+690,barbeton daisy,osteospermum,1.0,False
+691,barbeton daisy,gazania,0.9992731213569641,False
+692,barbeton daisy,barbeton daisy,1.0,True
+693,barbeton daisy,barbeton daisy,0.9999997615814209,True
+694,barbeton daisy,barbeton daisy,1.0,True
+695,barbeton daisy,barbeton daisy,0.9995675683021545,True
+696,barbeton daisy,black-eyed susan,0.9985894560813904,False
+697,barbeton daisy,barbeton daisy,0.9978823065757751,True
+698,barbeton daisy,gazania,0.9999821186065674,False
+699,barbeton daisy,barbeton daisy,0.970687747001648,True
+700,barbeton daisy,gazania,0.9513545632362366,False
+701,barbeton daisy,barbeton daisy,0.9915860891342163,True
+702,barbeton daisy,osteospermum,0.6856443285942078,False
+703,barbeton daisy,barbeton daisy,0.9996191263198853,True
+704,barbeton daisy,barbeton daisy,0.9334165453910828,True
+705,barbeton daisy,barbeton daisy,0.9419893026351929,True
+706,barbeton daisy,barbeton daisy,0.9994489550590515,True
+707,barbeton daisy,barbeton daisy,1.0,True
+708,barbeton daisy,orange dahlia,1.0,False
+709,barbeton daisy,barbeton daisy,0.5931168794631958,True
+710,barbeton daisy,black-eyed susan,1.0,False
+711,barbeton daisy,barbeton daisy,1.0,True
+712,barbeton daisy,gazania,1.0,False
+713,barbeton daisy,gazania,0.42043060064315796,False
+714,barbeton daisy,osteospermum,0.9999921321868896,False
+715,barbeton daisy,osteospermum,0.7057831883430481,False
+716,barbeton daisy,barbeton daisy,1.0,True
+717,barbeton daisy,barbeton daisy,0.9991905093193054,True
+718,barbeton daisy,gazania,0.9046503901481628,False
+719,barbeton daisy,barbeton daisy,0.7953680157661438,True
+720,sword lily,sword lily,0.9998841285705566,True
+721,sword lily,canna lily,0.7549034357070923,False
+722,sword lily,sword lily,0.9997825026512146,True
+723,sword lily,canna lily,0.9752286672592163,False
+724,sword lily,sword lily,0.9845870733261108,True
+725,sword lily,sword lily,0.9999654293060303,True
+726,sword lily,sword lily,0.19510893523693085,True
+727,sword lily,sword lily,0.981139600276947,True
+728,sword lily,desert-rose,0.8228811621665955,False
+729,sword lily,bearded iris,0.8977012634277344,False
+730,sword lily,sword lily,0.9999457597732544,True
+731,sword lily,daffodil,0.8802493214607239,False
+732,sword lily,hippeastrum,0.9998795986175537,False
+733,sword lily,azalea,0.7164090871810913,False
+734,sword lily,canna lily,0.9320285320281982,False
+735,sword lily,mexican petunia,0.9403486847877502,False
+736,sword lily,sword lily,0.9999997615814209,True
+737,sword lily,bearded iris,0.9997393488883972,False
+738,sword lily,sword lily,0.9748002886772156,True
+739,sword lily,sword lily,0.9998146891593933,True
+740,sword lily,sword lily,0.7021678686141968,True
+741,sword lily,geranium,0.9030188322067261,False
+742,sword lily,siam tulip,0.7327789068222046,False
+743,sword lily,sword lily,0.6351005434989929,True
+744,sword lily,sword lily,0.9990405440330505,True
+745,sword lily,sword lily,0.7735152840614319,True
+746,sword lily,sword lily,0.6469853520393372,True
+747,sword lily,sword lily,0.9032199382781982,True
+748,sword lily,bearded iris,0.9995833039283752,False
+749,sword lily,desert-rose,0.7563760876655579,False
+750,sword lily,corn poppy,0.9998059868812561,False
+751,sword lily,sword lily,0.5926665663719177,True
+752,sword lily,sword lily,0.696063220500946,True
+753,sword lily,sword lily,0.9999977350234985,True
+754,sword lily,canna lily,0.29829683899879456,False
+755,sword lily,hippeastrum,0.9982348680496216,False
+756,sword lily,sword lily,0.999990701675415,True
+757,sword lily,desert-rose,0.656109631061554,False
+758,sword lily,sword lily,0.9999916553497314,True
+759,morning glory,morning glory,0.9603384137153625,True
+760,morning glory,morning glory,0.8411062359809875,True
+761,morning glory,morning glory,1.0,True
+762,morning glory,morning glory,0.9875084757804871,True
+763,morning glory,morning glory,0.8039751648902893,True
+764,morning glory,morning glory,0.9999998807907104,True
+765,morning glory,morning glory,0.9771507978439331,True
+766,morning glory,morning glory,0.9999452829360962,True
+767,morning glory,morning glory,1.0,True
+768,morning glory,morning glory,0.9850407242774963,True
+769,morning glory,balloon flower,0.9304577708244324,False
+770,morning glory,morning glory,1.0,True
+771,morning glory,morning glory,1.0,True
+772,morning glory,morning glory,1.0,True
+773,morning glory,morning glory,0.9994251728057861,True
+774,morning glory,tree mallow,0.997162401676178,False
+775,morning glory,morning glory,0.9999940395355225,True
+776,morning glory,morning glory,0.9999158382415771,True
+777,morning glory,morning glory,0.9293365478515625,True
+778,morning glory,morning glory,0.999755322933197,True
+779,morning glory,morning glory,1.0,True
+780,morning glory,morning glory,0.9736936092376709,True
+781,morning glory,morning glory,1.0,True
+782,morning glory,thorn apple,0.9999674558639526,False
+783,morning glory,morning glory,1.0,True
+784,morning glory,morning glory,0.9999713897705078,True
+785,morning glory,morning glory,0.9282232522964478,True
+786,morning glory,morning glory,0.9087023735046387,True
+787,morning glory,morning glory,0.9399133324623108,True
+788,morning glory,morning glory,0.9999822378158569,True
+789,morning glory,mexican petunia,0.614956796169281,False
+790,morning glory,morning glory,0.9999998807907104,True
+791,columbine,wallflower,0.6359261870384216,False
+792,columbine,columbine,1.0,True
+793,columbine,japanese anemone,0.8959606289863586,False
+794,columbine,columbine,0.9997401833534241,True
+795,columbine,columbine,0.9999721050262451,True
+796,columbine,clematis,0.9321749806404114,False
+797,columbine,gaura,0.9999361038208008,False
+798,columbine,columbine,0.5806650519371033,True
+799,columbine,lenten rose,0.9145232439041138,False
+800,columbine,columbine,0.9997454285621643,True
+801,columbine,columbine,0.6848735213279724,True
+802,columbine,columbine,0.9972532391548157,True
+803,columbine,columbine,0.9970346689224243,True
+804,columbine,columbine,0.9999998807907104,True
+805,columbine,columbine,0.9999698400497437,True
+806,columbine,wild pansy,0.999962329864502,False
+807,columbine,columbine,0.9999998807907104,True
+808,columbine,columbine,0.8641873598098755,True
+809,columbine,columbine,0.9998879432678223,True
+810,columbine,columbine,0.998772919178009,True
+811,columbine,columbine,0.997177004814148,True
+812,columbine,columbine,1.0,True
+813,columbine,columbine,0.9977248311042786,True
+814,columbine,columbine,0.9968264102935791,True
+815,columbine,columbine,0.9999377727508545,True
+816,columbine,columbine,0.6583655476570129,True
+817,geranium,geranium,1.0,True
+818,geranium,geranium,1.0,True
+819,geranium,geranium,1.0,True
+820,geranium,geranium,1.0,True
+821,geranium,geranium,1.0,True
+822,geranium,geranium,1.0,True
+823,geranium,geranium,1.0,True
+824,geranium,geranium,1.0,True
+825,geranium,geranium,1.0,True
+826,geranium,geranium,1.0,True
+827,geranium,geranium,1.0,True
+828,geranium,geranium,1.0,True
+829,geranium,geranium,1.0,True
+830,geranium,geranium,1.0,True
+831,geranium,geranium,1.0,True
+832,geranium,geranium,1.0,True
+833,geranium,geranium,1.0,True
+834,geranium,geranium,1.0,True
+835,geranium,geranium,1.0,True
+836,geranium,geranium,1.0,True
+837,geranium,geranium,1.0,True
+838,geranium,geranium,1.0,True
+839,geranium,geranium,1.0,True
+840,geranium,geranium,1.0,True
+841,geranium,geranium,1.0,True
+842,geranium,geranium,1.0,True
+843,geranium,geranium,1.0,True
+844,geranium,geranium,1.0,True
+845,geranium,geranium,1.0,True
+846,geranium,geranium,1.0,True
+847,geranium,geranium,1.0,True
+848,geranium,geranium,1.0,True
+849,geranium,geranium,1.0,True
+850,geranium,geranium,1.0,True
+851,bishop of llandaff,bishop of llandaff,1.0,True
+852,bishop of llandaff,bishop of llandaff,1.0,True
+853,bishop of llandaff,bishop of llandaff,1.0,True
+854,bishop of llandaff,bishop of llandaff,1.0,True
+855,bishop of llandaff,bishop of llandaff,1.0,True
+856,bishop of llandaff,bishop of llandaff,1.0,True
+857,bishop of llandaff,bishop of llandaff,1.0,True
+858,bishop of llandaff,bishop of llandaff,1.0,True
+859,bishop of llandaff,bishop of llandaff,1.0,True
+860,bishop of llandaff,bishop of llandaff,1.0,True
+861,bishop of llandaff,bishop of llandaff,1.0,True
+862,bishop of llandaff,bishop of llandaff,1.0,True
+863,bishop of llandaff,bishop of llandaff,1.0,True
+864,bishop of llandaff,bishop of llandaff,1.0,True
+865,bishop of llandaff,bishop of llandaff,1.0,True
+866,bishop of llandaff,bishop of llandaff,1.0,True
+867,bishop of llandaff,bishop of llandaff,0.9766900539398193,True
+868,bishop of llandaff,bishop of llandaff,1.0,True
+869,bishop of llandaff,bishop of llandaff,1.0,True
+870,bishop of llandaff,bishop of llandaff,1.0,True
+871,bishop of llandaff,bishop of llandaff,1.0,True
+872,bishop of llandaff,bishop of llandaff,1.0,True
+873,bishop of llandaff,bishop of llandaff,1.0,True
+874,bishop of llandaff,bishop of llandaff,1.0,True
+875,bishop of llandaff,bishop of llandaff,1.0,True
+876,bishop of llandaff,bishop of llandaff,1.0,True
+877,bishop of llandaff,bishop of llandaff,1.0,True
+878,bishop of llandaff,bishop of llandaff,1.0,True
+879,bishop of llandaff,bishop of llandaff,1.0,True
+880,bishop of llandaff,bishop of llandaff,1.0,True
+881,bishop of llandaff,bishop of llandaff,1.0,True
+882,bishop of llandaff,bishop of llandaff,1.0,True
+883,bishop of llandaff,bishop of llandaff,1.0,True
+884,tree mallow,tree mallow,1.0,True
+885,tree mallow,tree mallow,1.0,True
+886,tree mallow,tree mallow,1.0,True
+887,tree mallow,tree mallow,1.0,True
+888,tree mallow,tree mallow,1.0,True
+889,tree mallow,tree mallow,1.0,True
+890,tree mallow,pelargonium,0.766237735748291,False
+891,tree mallow,tree mallow,1.0,True
+892,tree mallow,tree mallow,1.0,True
+893,tree mallow,tree mallow,1.0,True
+894,tree mallow,tree mallow,1.0,True
+895,tree mallow,tree mallow,0.9998581409454346,True
+896,tree mallow,tree mallow,1.0,True
+897,tree mallow,tree mallow,1.0,True
+898,tree mallow,tree mallow,1.0,True
+899,tree mallow,tree mallow,1.0,True
+900,tree mallow,tree mallow,1.0,True
+901,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+902,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+903,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+904,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+905,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+906,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+907,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+908,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+909,pink-yellow dahlia,pink-yellow dahlia,0.9999992847442627,True
+910,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+911,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+912,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+913,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+914,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+915,pink-yellow dahlia,pink-yellow dahlia,0.9995392560958862,True
+916,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+917,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+918,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+919,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+920,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+921,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+922,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+923,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+924,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+925,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+926,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+927,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+928,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+929,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+930,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+931,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+932,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+933,pink-yellow dahlia,pink-yellow dahlia,1.0,True
+934,bee balm,bee balm,0.9975702166557312,True
+935,bee balm,bee balm,0.9990788698196411,True
+936,bee balm,bee balm,0.9999996423721313,True
+937,bee balm,bee balm,1.0,True
+938,bee balm,bee balm,0.9999202489852905,True
+939,bee balm,bee balm,0.9905604720115662,True
+940,bee balm,bee balm,1.0,True
+941,bee balm,bee balm,0.9999967813491821,True
+942,bee balm,bee balm,1.0,True
+943,bee balm,bee balm,0.9756331443786621,True
+944,bee balm,bee balm,1.0,True
+945,bee balm,bee balm,1.0,True
+946,bee balm,bee balm,1.0,True
+947,bee balm,bee balm,1.0,True
+948,bee balm,bee balm,1.0,True
+949,bee balm,bee balm,0.9999967813491821,True
+950,bee balm,bee balm,0.9999814033508301,True
+951,bee balm,bee balm,1.0,True
+952,bee balm,bee balm,1.0,True
+953,bee balm,bee balm,0.9990569949150085,True
+954,snapdragon,snapdragon,1.0,True
+955,snapdragon,snapdragon,0.8180931210517883,True
+956,snapdragon,snapdragon,0.9999533891677856,True
+957,snapdragon,trumpet creeper,0.6847822070121765,False
+958,snapdragon,snapdragon,0.9995829463005066,True
+959,snapdragon,snapdragon,0.9912276864051819,True
+960,snapdragon,snapdragon,0.9989668130874634,True
+961,snapdragon,geranium,0.9951884746551514,False
+962,snapdragon,snapdragon,0.9969514608383179,True
+963,snapdragon,snapdragon,0.9997788071632385,True
+964,snapdragon,trumpet creeper,0.8485713601112366,False
+965,snapdragon,snapdragon,1.0,True
+966,snapdragon,ruby-lipped cattleya,0.9996088147163391,False
+967,snapdragon,snapdragon,0.996961772441864,True
+968,snapdragon,snapdragon,0.9986528158187866,True
+969,snapdragon,snapdragon,0.9893109798431396,True
+970,snapdragon,snapdragon,0.9998654127120972,True
+971,snapdragon,snapdragon,0.9754879474639893,True
+972,snapdragon,snapdragon,0.9999997615814209,True
+973,snapdragon,snapdragon,0.9992762207984924,True
+974,snapdragon,snapdragon,0.9854696989059448,True
+975,snapdragon,trumpet creeper,0.5770546793937683,False
+976,snapdragon,snapdragon,0.8548414707183838,True
+977,snapdragon,wallflower,0.6199578642845154,False
+978,snapdragon,foxglove,0.38605841994285583,False
+979,snapdragon,petunia,0.8710511326789856,False
+980,californian poppy,californian poppy,1.0,True
+981,californian poppy,californian poppy,1.0,True
+982,californian poppy,californian poppy,1.0,True
+983,californian poppy,californian poppy,1.0,True
+984,californian poppy,californian poppy,1.0,True
+985,californian poppy,californian poppy,1.0,True
+986,californian poppy,californian poppy,1.0,True
+987,californian poppy,californian poppy,1.0,True
+988,californian poppy,californian poppy,1.0,True
+989,californian poppy,californian poppy,1.0,True
+990,californian poppy,californian poppy,1.0,True
+991,californian poppy,californian poppy,1.0,True
+992,californian poppy,californian poppy,1.0,True
+993,californian poppy,californian poppy,1.0,True
+994,californian poppy,californian poppy,1.0,True
+995,californian poppy,californian poppy,1.0,True
+996,californian poppy,californian poppy,1.0,True
+997,californian poppy,californian poppy,0.9999983310699463,True
+998,californian poppy,californian poppy,1.0,True
+999,californian poppy,californian poppy,1.0,True
+1000,californian poppy,californian poppy,1.0,True
+1001,californian poppy,californian poppy,1.0,True
+1002,californian poppy,californian poppy,1.0,True
+1003,californian poppy,californian poppy,1.0,True
+1004,californian poppy,californian poppy,1.0,True
+1005,californian poppy,californian poppy,1.0,True
+1006,californian poppy,californian poppy,1.0,True
+1007,californian poppy,californian poppy,1.0,True
+1008,californian poppy,californian poppy,1.0,True
+1009,californian poppy,californian poppy,1.0,True
+1010,californian poppy,silverbush,0.713302731513977,False
+1011,bird of paradise,bird of paradise,0.9841981530189514,True
+1012,bird of paradise,bird of paradise,0.992656409740448,True
+1013,bird of paradise,bird of paradise,1.0,True
+1014,bird of paradise,bird of paradise,0.999995231628418,True
+1015,bird of paradise,bird of paradise,0.9992191791534424,True
+1016,bird of paradise,bird of paradise,0.6917223334312439,True
+1017,bird of paradise,bird of paradise,0.9780440926551819,True
+1018,bird of paradise,bird of paradise,1.0,True
+1019,bird of paradise,bird of paradise,0.9956681728363037,True
+1020,bird of paradise,bird of paradise,0.9912958145141602,True
+1021,bird of paradise,bird of paradise,0.9999998807907104,True
+1022,bird of paradise,bird of paradise,0.9999912977218628,True
+1023,bird of paradise,bird of paradise,0.9969768524169922,True
+1024,bird of paradise,bird of paradise,0.9996645450592041,True
+1025,bird of paradise,bird of paradise,0.9993152618408203,True
+1026,bird of paradise,bird of paradise,0.9664457440376282,True
+1027,bird of paradise,bird of paradise,0.9999861717224121,True
+1028,bird of paradise,bird of paradise,1.0,True
+1029,bird of paradise,bird of paradise,0.9999192953109741,True
+1030,bird of paradise,bird of paradise,0.9999964237213135,True
+1031,bird of paradise,bird of paradise,0.9999852180480957,True
+1032,bird of paradise,bird of paradise,0.9999964237213135,True
+1033,bird of paradise,bird of paradise,0.9551587104797363,True
+1034,bird of paradise,bird of paradise,0.9999997615814209,True
+1035,bird of paradise,bird of paradise,0.9671996831893921,True
+1036,bird of paradise,bird of paradise,0.731127142906189,True
+1037,fritillary,fritillary,1.0,True
+1038,fritillary,fritillary,0.999993085861206,True
+1039,fritillary,fritillary,0.8890888094902039,True
+1040,fritillary,fritillary,0.9999836683273315,True
+1041,fritillary,daffodil,0.9940860271453857,False
+1042,fritillary,fritillary,1.0,True
+1043,fritillary,fritillary,0.9931377172470093,True
+1044,fritillary,fritillary,1.0,True
+1045,fritillary,fritillary,0.8649237155914307,True
+1046,fritillary,fritillary,1.0,True
+1047,fritillary,fritillary,1.0,True
+1048,fritillary,fritillary,1.0,True
+1049,fritillary,fritillary,0.9999934434890747,True
+1050,fritillary,fritillary,0.9999984502792358,True
+1051,fritillary,fritillary,0.9999969005584717,True
+1052,fritillary,fritillary,0.6821165680885315,True
+1053,fritillary,fritillary,0.9447306990623474,True
+1054,fritillary,fritillary,0.9999995231628418,True
+1055,fritillary,fritillary,1.0,True
+1056,fritillary,fritillary,1.0,True
+1057,fritillary,fritillary,1.0,True
+1058,fritillary,fritillary,1.0,True
+1059,fritillary,fritillary,1.0,True
+1060,fritillary,fritillary,0.9999966621398926,True
+1061,fritillary,fritillary,1.0,True
+1062,fritillary,daffodil,0.7588720321655273,False
+1063,fritillary,daffodil,0.9723002314567566,False
+1064,sweet william,sweet william,0.9999942779541016,True
+1065,sweet william,sweet william,1.0,True
+1066,sweet william,mexican petunia,0.7101188898086548,False
+1067,sweet william,sweet william,0.9999996423721313,True
+1068,sweet william,sweet william,0.7979327440261841,True
+1069,sweet william,sweet william,0.9304548501968384,True
+1070,sweet william,sweet william,0.9510704874992371,True
+1071,sweet william,azalea,0.9998074173927307,False
+1072,sweet william,sweet william,1.0,True
+1073,sweet william,tree mallow,0.9990897178649902,False
+1074,sweet william,azalea,0.9915659427642822,False
+1075,sweet william,sweet william,0.9999901056289673,True
+1076,sweet william,sweet william,1.0,True
+1077,sweet william,sweet william,0.999969482421875,True
+1078,sweet william,sweet william,1.0,True
+1079,sweet william,sweet william,0.6666810512542725,True
+1080,sweet william,sweet william,1.0,True
+1081,sweet william,sweet william,0.9999998807907104,True
+1082,sweet william,sweet william,1.0,True
+1083,sweet william,sweet william,1.0,True
+1084,sweet william,sweet william,1.0,True
+1085,sweet william,sweet william,0.9999666213989258,True
+1086,sweet william,sweet william,1.0,True
+1087,sweet william,sweet william,1.0,True
+1088,sweet william,sweet william,1.0,True
+1089,sweet william,sweet william,1.0,True
+1090,azalea,azalea,1.0,True
+1091,azalea,azalea,1.0,True
+1092,azalea,azalea,1.0,True
+1093,azalea,azalea,0.8438951373100281,True
+1094,azalea,azalea,0.9998772144317627,True
+1095,azalea,azalea,0.9999997615814209,True
+1096,azalea,azalea,0.9999958276748657,True
+1097,azalea,azalea,0.9999985694885254,True
+1098,azalea,azalea,0.9999440908432007,True
+1099,azalea,azalea,1.0,True
+1100,azalea,azalea,0.9999972581863403,True
+1101,azalea,azalea,0.9999947547912598,True
+1102,azalea,camellia,0.48748767375946045,False
+1103,azalea,azalea,1.0,True
+1104,azalea,bishop of llandaff,0.721494197845459,False
+1105,azalea,azalea,0.9999418258666992,True
+1106,azalea,azalea,0.9999922513961792,True
+1107,azalea,azalea,0.9999338388442993,True
+1108,azalea,azalea,1.0,True
+1109,azalea,azalea,0.9953745007514954,True
+1110,azalea,azalea,0.9999920129776001,True
+1111,azalea,azalea,0.9999998807907104,True
+1112,azalea,azalea,1.0,True
+1113,azalea,azalea,1.0,True
+1114,azalea,azalea,0.9998911619186401,True
+1115,azalea,azalea,1.0,True
+1116,azalea,azalea,1.0,True
+1117,azalea,azalea,0.9989758729934692,True
+1118,azalea,canna lily,0.9999926090240479,False
+1119,primula,primula,0.8676216006278992,True
+1120,primula,primula,0.9967104196548462,True
+1121,primula,primula,0.9999945163726807,True
+1122,primula,primula,0.9989355206489563,True
+1123,primula,primula,0.9968982934951782,True
+1124,primula,primula,0.7446014881134033,True
+1125,primula,primula,0.9999929666519165,True
+1126,primula,primula,0.9604848623275757,True
+1127,primula,primula,1.0,True
+1128,primula,primula,0.8627091646194458,True
+1129,primula,primula,0.934063732624054,True
+1130,primula,primula,1.0,True
+1131,primula,primula,0.9999855756759644,True
+1132,primula,primula,0.999977707862854,True
+1133,primula,primula,0.9538366794586182,True
+1134,primula,primula,1.0,True
+1135,primula,primula,1.0,True
+1136,primula,primula,1.0,True
+1137,primula,primula,0.9999947547912598,True
+1138,primula,primula,1.0,True
+1139,primula,primula,0.9999982118606567,True
+1140,primula,primula,0.9235669374465942,True
+1141,primula,primula,0.9999997615814209,True
+1142,primula,bolero deep blue,0.3803802728652954,False
+1143,primula,primula,1.0,True
+1144,primula,primula,0.9902848601341248,True
+1145,primula,primula,0.9339476823806763,True
+1146,primula,geranium,0.960357129573822,False
+1147,cape flower,cape flower,1.0,True
+1148,cape flower,cape flower,1.0,True
+1149,cape flower,cape flower,1.0,True
+1150,cape flower,cape flower,0.9999896287918091,True
+1151,cape flower,cape flower,1.0,True
+1152,cape flower,cape flower,1.0,True
+1153,cape flower,cape flower,0.9978978633880615,True
+1154,cape flower,cape flower,1.0,True
+1155,cape flower,cape flower,1.0,True
+1156,cape flower,cape flower,1.0,True
+1157,cape flower,cape flower,1.0,True
+1158,cape flower,cape flower,1.0,True
+1159,cape flower,cape flower,1.0,True
+1160,cape flower,cape flower,0.9999995231628418,True
+1161,cape flower,cape flower,1.0,True
+1162,cape flower,cape flower,1.0,True
+1163,cape flower,cape flower,1.0,True
+1164,cape flower,cape flower,0.9999995231628418,True
+1165,cape flower,cape flower,1.0,True
+1166,cape flower,cape flower,1.0,True
+1167,cape flower,cape flower,1.0,True
+1168,cape flower,cape flower,1.0,True
+1169,cape flower,cape flower,1.0,True
+1170,cape flower,cape flower,1.0,True
+1171,cape flower,cape flower,1.0,True
+1172,cape flower,cape flower,1.0,True
+1173,cape flower,cape flower,0.9991474151611328,True
+1174,cape flower,cape flower,1.0,True
+1175,cape flower,cape flower,1.0,True
+1176,cape flower,cape flower,1.0,True
+1177,cape flower,cape flower,1.0,True
+1178,cape flower,cape flower,1.0,True
+1179,purple coneflower,purple coneflower,1.0,True
+1180,purple coneflower,purple coneflower,0.9997650980949402,True
+1181,purple coneflower,purple coneflower,1.0,True
+1182,purple coneflower,purple coneflower,1.0,True
+1183,purple coneflower,purple coneflower,0.9999998807907104,True
+1184,purple coneflower,purple coneflower,1.0,True
+1185,purple coneflower,osteospermum,0.9999998807907104,False
+1186,purple coneflower,purple coneflower,1.0,True
+1187,purple coneflower,purple coneflower,0.7200602889060974,True
+1188,purple coneflower,purple coneflower,0.999996542930603,True
+1189,purple coneflower,purple coneflower,1.0,True
+1190,purple coneflower,purple coneflower,1.0,True
+1191,purple coneflower,purple coneflower,1.0,True
+1192,purple coneflower,purple coneflower,1.0,True
+1193,purple coneflower,purple coneflower,1.0,True
+1194,purple coneflower,purple coneflower,0.9999996423721313,True
+1195,purple coneflower,purple coneflower,1.0,True
+1196,purple coneflower,osteospermum,0.8265827298164368,False
+1197,purple coneflower,purple coneflower,1.0,True
+1198,purple coneflower,purple coneflower,1.0,True
+1199,purple coneflower,purple coneflower,0.9999969005584717,True
+1200,purple coneflower,purple coneflower,1.0,True
+1201,purple coneflower,purple coneflower,0.9944387674331665,True
+1202,purple coneflower,purple coneflower,1.0,True
+1203,purple coneflower,purple coneflower,1.0,True
+1204,purple coneflower,purple coneflower,1.0,True
+1205,colt's foot,colt's foot,0.9998601675033569,True
+1206,colt's foot,colt's foot,0.999993085861206,True
+1207,colt's foot,colt's foot,0.9998511075973511,True
+1208,colt's foot,colt's foot,0.9990295171737671,True
+1209,colt's foot,common dandelion,0.9998226761817932,False
+1210,colt's foot,colt's foot,1.0,True
+1211,colt's foot,colt's foot,1.0,True
+1212,colt's foot,colt's foot,0.9997695088386536,True
+1213,colt's foot,common dandelion,0.9961755275726318,False
+1214,colt's foot,colt's foot,0.38409703969955444,True
+1215,colt's foot,colt's foot,1.0,True
+1216,colt's foot,colt's foot,0.7310131788253784,True
+1217,colt's foot,common dandelion,0.9337780475616455,False
+1218,colt's foot,common dandelion,0.46455109119415283,False
+1219,colt's foot,colt's foot,0.9886655807495117,True
+1220,colt's foot,common dandelion,0.9134611487388611,False
+1221,colt's foot,colt's foot,0.9999908208847046,True
+1222,colt's foot,colt's foot,0.9995694756507874,True
+1223,colt's foot,common dandelion,0.9975274205207825,False
+1224,colt's foot,common dandelion,0.7485829591751099,False
+1225,colt's foot,common dandelion,0.9241418242454529,False
+1226,colt's foot,colt's foot,0.9999967813491821,True
+1227,colt's foot,colt's foot,0.8354811668395996,True
+1228,colt's foot,colt's foot,0.5526754260063171,True
+1229,colt's foot,common dandelion,0.9999947547912598,False
+1230,colt's foot,common dandelion,0.9999985694885254,False
+1231,artichoke,artichoke,0.7122317552566528,True
+1232,artichoke,artichoke,0.9998840093612671,True
+1233,artichoke,artichoke,0.9636275172233582,True
+1234,artichoke,artichoke,0.9994115829467773,True
+1235,artichoke,artichoke,0.9986838698387146,True
+1236,artichoke,artichoke,1.0,True
+1237,artichoke,artichoke,0.9999397993087769,True
+1238,artichoke,artichoke,0.9997466206550598,True
+1239,artichoke,artichoke,0.9978088736534119,True
+1240,artichoke,artichoke,0.9999994039535522,True
+1241,artichoke,artichoke,0.9955370426177979,True
+1242,artichoke,artichoke,1.0,True
+1243,artichoke,artichoke,0.9990890026092529,True
+1244,artichoke,artichoke,0.8705777525901794,True
+1245,artichoke,artichoke,0.9563092589378357,True
+1246,artichoke,artichoke,0.9999817609786987,True
+1247,artichoke,artichoke,0.999997615814209,True
+1248,artichoke,artichoke,0.8400107622146606,True
+1249,artichoke,artichoke,0.9999995231628418,True
+1250,artichoke,artichoke,0.9818896055221558,True
+1251,artichoke,artichoke,0.9999808073043823,True
+1252,artichoke,artichoke,0.9999953508377075,True
+1253,artichoke,artichoke,1.0,True
+1254,wild pansy,wild pansy,1.0,True
+1255,wild pansy,wild pansy,1.0,True
+1256,wild pansy,wild pansy,1.0,True
+1257,wild pansy,wild pansy,0.9974773526191711,True
+1258,wild pansy,wild pansy,1.0,True
+1259,wild pansy,wild pansy,1.0,True
+1260,wild pansy,wild pansy,1.0,True
+1261,wild pansy,wild pansy,1.0,True
+1262,wild pansy,wild pansy,1.0,True
+1263,wild pansy,wild pansy,1.0,True
+1264,wild pansy,wild pansy,0.9997617602348328,True
+1265,wild pansy,wild pansy,1.0,True
+1266,wild pansy,wild pansy,0.9978650212287903,True
+1267,wild pansy,wild pansy,1.0,True
+1268,wild pansy,wild pansy,1.0,True
+1269,wild pansy,wild pansy,0.9999459981918335,True
+1270,wild pansy,wild pansy,1.0,True
+1271,wild pansy,wild pansy,1.0,True
+1272,wild pansy,wild pansy,0.9999678134918213,True
+1273,wild pansy,wild pansy,1.0,True
+1274,wild pansy,wild pansy,0.9999960660934448,True
+1275,wild pansy,wild pansy,0.9999998807907104,True
+1276,wild pansy,wild pansy,0.7739621996879578,True
+1277,wild pansy,wild pansy,1.0,True
+1278,wild pansy,wild pansy,1.0,True
+1279,wild pansy,wild pansy,1.0,True
+1280,peruvian lily,peruvian lily,1.0,True
+1281,peruvian lily,peruvian lily,0.9527302384376526,True
+1282,peruvian lily,hippeastrum,0.685944139957428,False
+1283,peruvian lily,moon orchid,0.6274371147155762,False
+1284,peruvian lily,peruvian lily,0.9998282194137573,True
+1285,peruvian lily,peruvian lily,1.0,True
+1286,peruvian lily,peruvian lily,0.9999984502792358,True
+1287,peruvian lily,peruvian lily,0.9999997615814209,True
+1288,peruvian lily,peruvian lily,1.0,True
+1289,peruvian lily,peruvian lily,1.0,True
+1290,peruvian lily,peruvian lily,1.0,True
+1291,peruvian lily,peruvian lily,0.9997860789299011,True
+1292,peruvian lily,peruvian lily,0.9999740123748779,True
+1293,peruvian lily,peruvian lily,0.9934506416320801,True
+1294,peruvian lily,peruvian lily,0.9999867677688599,True
+1295,peruvian lily,peruvian lily,0.7471983432769775,True
+1296,peruvian lily,peruvian lily,1.0,True
+1297,peruvian lily,peruvian lily,0.5100410580635071,True
+1298,peruvian lily,peruvian lily,1.0,True
+1299,peruvian lily,peruvian lily,0.9999716281890869,True
+1300,peruvian lily,californian poppy,0.9977425336837769,False
+1301,peruvian lily,english marigold,0.43730729818344116,False
+1302,peruvian lily,canna lily,0.8379881381988525,False
+1303,peruvian lily,peruvian lily,0.9999862909317017,True
+1304,peruvian lily,peruvian lily,0.4925484359264374,True
+1305,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1306,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1307,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1308,ruby-lipped cattleya,ruby-lipped cattleya,0.9847888946533203,True
+1309,ruby-lipped cattleya,ruby-lipped cattleya,0.9996170997619629,True
+1310,ruby-lipped cattleya,ruby-lipped cattleya,0.9667518138885498,True
+1311,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1312,ruby-lipped cattleya,ruby-lipped cattleya,0.9999754428863525,True
+1313,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1314,ruby-lipped cattleya,ruby-lipped cattleya,0.7606420516967773,True
+1315,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1316,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1317,ruby-lipped cattleya,ruby-lipped cattleya,0.7370338439941406,True
+1318,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1319,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1320,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1321,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1322,ruby-lipped cattleya,ruby-lipped cattleya,0.9999661445617676,True
+1323,ruby-lipped cattleya,ruby-lipped cattleya,0.9994792342185974,True
+1324,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1325,ruby-lipped cattleya,ruby-lipped cattleya,1.0,True
+1326,ruby-lipped cattleya,ruby-lipped cattleya,0.999197781085968,True
+1327,canna lily,yellow iris,0.8414500951766968,False
+1328,canna lily,yellow iris,0.9697253108024597,False
+1329,canna lily,corn poppy,0.995381236076355,False
+1330,canna lily,canna lily,0.9988045692443848,True
+1331,canna lily,canna lily,0.9999998807907104,True
+1332,canna lily,canna lily,0.9651119112968445,True
+1333,canna lily,canna lily,0.9999974966049194,True
+1334,canna lily,canna lily,0.9993066787719727,True
+1335,canna lily,canna lily,0.9999998807907104,True
+1336,canna lily,canna lily,0.8987640738487244,True
+1337,canna lily,canna lily,0.47983336448669434,True
+1338,canna lily,canna lily,0.9999195337295532,True
+1339,canna lily,canna lily,0.6758129596710205,True
+1340,canna lily,canna lily,0.9523758888244629,True
+1341,canna lily,canna lily,0.7805981040000916,True
+1342,canna lily,canna lily,0.9949354529380798,True
+1343,canna lily,canna lily,0.9552793502807617,True
+1344,canna lily,yellow iris,0.493280291557312,False
+1345,canna lily,canna lily,0.49389535188674927,True
+1346,canna lily,canna lily,1.0,True
+1347,canna lily,canna lily,0.9989039897918701,True
+1348,canna lily,canna lily,0.9999979734420776,True
+1349,canna lily,canna lily,0.9234127402305603,True
+1350,canna lily,canna lily,0.6283871531486511,True
+1351,canna lily,canna lily,0.9981763362884521,True
+1352,gazania,gazania,1.0,True
+1353,gazania,gazania,1.0,True
+1354,gazania,gazania,0.9358006715774536,True
+1355,gazania,gazania,1.0,True
+1356,gazania,gazania,1.0,True
+1357,gazania,gazania,1.0,True
+1358,gazania,gazania,0.9867768883705139,True
+1359,gazania,gazania,1.0,True
+1360,gazania,gazania,1.0,True
+1361,gazania,gazania,1.0,True
+1362,gazania,gazania,1.0,True
+1363,gazania,gazania,0.999957799911499,True
+1364,gazania,gazania,1.0,True
+1365,gazania,gazania,1.0,True
+1366,gazania,gazania,0.9999997615814209,True
+1367,gazania,gazania,1.0,True
+1368,gazania,gazania,1.0,True
+1369,gazania,gazania,1.0,True
+1370,gazania,gazania,1.0,True
+1371,gazania,gazania,1.0,True
+1372,gazania,gazania,1.0,True
+1373,gazania,gazania,1.0,True
+1374,gazania,gazania,1.0,True
+1375,lenten rose,lenten rose,0.9992654919624329,True
+1376,lenten rose,lenten rose,0.9983691573143005,True
+1377,lenten rose,lenten rose,0.9999992847442627,True
+1378,lenten rose,camellia,0.7946595549583435,False
+1379,lenten rose,lenten rose,0.9999990463256836,True
+1380,lenten rose,lenten rose,0.9422669410705566,True
+1381,lenten rose,lenten rose,0.9993889331817627,True
+1382,lenten rose,lenten rose,0.9423366189002991,True
+1383,lenten rose,lenten rose,0.9994114637374878,True
+1384,lenten rose,lenten rose,0.5614252090454102,True
+1385,lenten rose,lenten rose,1.0,True
+1386,lenten rose,lenten rose,0.9749985933303833,True
+1387,lenten rose,lenten rose,0.9358412027359009,True
+1388,lenten rose,lenten rose,0.9998227953910828,True
+1389,lenten rose,lenten rose,0.9999948740005493,True
+1390,lenten rose,lenten rose,0.9999867677688599,True
+1391,lenten rose,lenten rose,1.0,True
+1392,lenten rose,lenten rose,0.9885371923446655,True
+1393,lenten rose,peruvian lily,0.35409921407699585,False
+1394,lenten rose,lenten rose,0.9622592926025391,True
+1395,buttercup,buttercup,0.9999998807907104,True
+1396,buttercup,buttercup,1.0,True
+1397,buttercup,buttercup,0.9996758699417114,True
+1398,buttercup,buttercup,0.9999573230743408,True
+1399,buttercup,buttercup,0.9915004968643188,True
+1400,buttercup,californian poppy,0.9999997615814209,False
+1401,buttercup,buttercup,0.9312344193458557,True
+1402,buttercup,buttercup,1.0,True
+1403,buttercup,buttercup,0.9999995231628418,True
+1404,buttercup,buttercup,0.9998093247413635,True
+1405,buttercup,buttercup,1.0,True
+1406,buttercup,buttercup,0.9998559951782227,True
+1407,buttercup,buttercup,0.9999998807907104,True
+1408,buttercup,buttercup,1.0,True
+1409,buttercup,buttercup,1.0,True
+1410,buttercup,buttercup,0.9991554021835327,True
+1411,buttercup,buttercup,0.9978693723678589,True
+1412,buttercup,buttercup,0.9999983310699463,True
+1413,buttercup,buttercup,1.0,True
+1414,buttercup,buttercup,1.0,True
+1415,buttercup,buttercup,0.9999959468841553,True
+1416,pelargonium,pelargonium,1.0,True
+1417,pelargonium,pelargonium,1.0,True
+1418,pelargonium,pelargonium,1.0,True
+1419,pelargonium,pelargonium,0.9804934859275818,True
+1420,pelargonium,pelargonium,1.0,True
+1421,pelargonium,pelargonium,1.0,True
+1422,pelargonium,pelargonium,0.9982545971870422,True
+1423,pelargonium,pelargonium,1.0,True
+1424,pelargonium,pelargonium,0.9999953508377075,True
+1425,pelargonium,pelargonium,1.0,True
+1426,pelargonium,pelargonium,1.0,True
+1427,pelargonium,pelargonium,1.0,True
+1428,pelargonium,pelargonium,1.0,True
+1429,pelargonium,pelargonium,1.0,True
+1430,pelargonium,pelargonium,1.0,True
+1431,pelargonium,pelargonium,1.0,True
+1432,pelargonium,pelargonium,1.0,True
+1433,pelargonium,pelargonium,1.0,True
+1434,pelargonium,pelargonium,1.0,True
+1435,pelargonium,pelargonium,1.0,True
+1436,pelargonium,pelargonium,1.0,True
+1437,desert-rose,azalea,0.8720698356628418,False
+1438,desert-rose,desert-rose,1.0,True
+1439,desert-rose,desert-rose,0.9999998807907104,True
+1440,desert-rose,desert-rose,0.9243679642677307,True
+1441,desert-rose,desert-rose,0.999944806098938,True
+1442,desert-rose,desert-rose,0.5083442330360413,True
+1443,desert-rose,desert-rose,0.9998873472213745,True
+1444,desert-rose,desert-rose,0.9999983310699463,True
+1445,desert-rose,desert-rose,1.0,True
+1446,desert-rose,desert-rose,0.9999996423721313,True
+1447,desert-rose,desert-rose,1.0,True
+1448,desert-rose,desert-rose,1.0,True
+1449,desert-rose,desert-rose,1.0,True
+1450,desert-rose,desert-rose,1.0,True
+1451,desert-rose,desert-rose,0.9999912977218628,True
+1452,desert-rose,desert-rose,0.9960494637489319,True
+1453,desert-rose,desert-rose,0.8824734091758728,True
+1454,desert-rose,desert-rose,0.9999960660934448,True
+1455,hippeastrum,hippeastrum,1.0,True
+1456,hippeastrum,hippeastrum,1.0,True
+1457,hippeastrum,hippeastrum,1.0,True
+1458,hippeastrum,hippeastrum,0.9992997646331787,True
+1459,hippeastrum,hippeastrum,0.9996947050094604,True
+1460,hippeastrum,hippeastrum,1.0,True
+1461,hippeastrum,gaura,0.9736530184745789,False
+1462,hippeastrum,hippeastrum,1.0,True
+1463,hippeastrum,hippeastrum,0.7389916181564331,True
+1464,hippeastrum,hippeastrum,0.9493574500083923,True
+1465,hippeastrum,hippeastrum,0.7595620155334473,True
+1466,hippeastrum,hippeastrum,0.9073070287704468,True
+1467,hippeastrum,hippeastrum,1.0,True
+1468,hippeastrum,hippeastrum,0.9999786615371704,True
+1469,hippeastrum,hippeastrum,0.9999972581863403,True
+1470,hippeastrum,hippeastrum,1.0,True
+1471,hippeastrum,hippeastrum,1.0,True
+1472,hippeastrum,hippeastrum,0.9999992847442627,True
+1473,hippeastrum,hippeastrum,1.0,True
+1474,hippeastrum,hippeastrum,0.9962802529335022,True
+1475,hippeastrum,hippeastrum,0.8281920552253723,True
+1476,hippeastrum,hippeastrum,0.999995231628418,True
+1477,hippeastrum,canna lily,0.9967466592788696,False
+1478,giant white arum lily,giant white arum lily,0.8992831707000732,True
+1479,giant white arum lily,giant white arum lily,0.5683712959289551,True
+1480,giant white arum lily,cape flower,0.11260205507278442,False
+1481,giant white arum lily,giant white arum lily,0.9250564575195312,True
+1482,giant white arum lily,giant white arum lily,0.9977008700370789,True
+1483,giant white arum lily,giant white arum lily,0.2717532515525818,True
+1484,giant white arum lily,frangipani,0.6391298770904541,False
+1485,giant white arum lily,giant white arum lily,0.999809205532074,True
+1486,giant white arum lily,giant white arum lily,0.9925432205200195,True
+1487,giant white arum lily,frangipani,0.9999772310256958,False
+1488,giant white arum lily,silverbush,0.6071774959564209,False
+1489,giant white arum lily,giant white arum lily,0.9767494201660156,True
+1490,giant white arum lily,giant white arum lily,0.9115311503410339,True
+1491,giant white arum lily,giant white arum lily,0.44024866819381714,True
+1492,giant white arum lily,giant white arum lily,0.9977756142616272,True
+1493,giant white arum lily,giant white arum lily,0.9995313882827759,True
+1494,giant white arum lily,giant white arum lily,0.9682504534721375,True
+1495,marigold,marigold,1.0,True
+1496,marigold,marigold,1.0,True
+1497,marigold,marigold,1.0,True
+1498,marigold,marigold,1.0,True
+1499,marigold,marigold,0.9998906850814819,True
+1500,marigold,marigold,0.9999994039535522,True
+1501,marigold,marigold,1.0,True
+1502,marigold,marigold,1.0,True
+1503,marigold,marigold,1.0,True
+1504,marigold,marigold,1.0,True
+1505,marigold,marigold,1.0,True
+1506,marigold,marigold,1.0,True
+1507,marigold,marigold,1.0,True
+1508,marigold,marigold,1.0,True
+1509,marigold,marigold,1.0,True
+1510,marigold,marigold,1.0,True
+1511,marigold,marigold,1.0,True
+1512,marigold,marigold,1.0,True
+1513,marigold,marigold,1.0,True
+1514,marigold,marigold,1.0,True
+1515,orange dahlia,orange dahlia,1.0,True
+1516,orange dahlia,orange dahlia,0.9999997615814209,True
+1517,orange dahlia,orange dahlia,1.0,True
+1518,orange dahlia,orange dahlia,1.0,True
+1519,orange dahlia,orange dahlia,1.0,True
+1520,orange dahlia,orange dahlia,1.0,True
+1521,orange dahlia,orange dahlia,1.0,True
+1522,orange dahlia,orange dahlia,1.0,True
+1523,orange dahlia,orange dahlia,1.0,True
+1524,orange dahlia,orange dahlia,1.0,True
+1525,orange dahlia,orange dahlia,1.0,True
+1526,orange dahlia,orange dahlia,1.0,True
+1527,orange dahlia,orange dahlia,1.0,True
+1528,orange dahlia,orange dahlia,1.0,True
+1529,orange dahlia,orange dahlia,1.0,True
+1530,orange dahlia,orange dahlia,1.0,True
+1531,orange dahlia,orange dahlia,1.0,True
+1532,orange dahlia,orange dahlia,1.0,True
+1533,orange dahlia,orange dahlia,1.0,True
+1534,orange dahlia,orange dahlia,1.0,True
+1535,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9998729228973389,True
+1536,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9999995231628418,True
+1537,hard-leaved pocket orchid,hard-leaved pocket orchid,1.0,True
+1538,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9999587535858154,True
+1539,hard-leaved pocket orchid,hard-leaved pocket orchid,1.0,True
+1540,hard-leaved pocket orchid,hard-leaved pocket orchid,1.0,True
+1541,hard-leaved pocket orchid,hard-leaved pocket orchid,0.999998927116394,True
+1542,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9982537627220154,True
+1543,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9994751811027527,True
+1544,hard-leaved pocket orchid,moon orchid,0.6885307431221008,False
+1545,hard-leaved pocket orchid,hard-leaved pocket orchid,1.0,True
+1546,hard-leaved pocket orchid,hard-leaved pocket orchid,0.8969492316246033,True
+1547,hard-leaved pocket orchid,hard-leaved pocket orchid,0.7585011720657349,True
+1548,hard-leaved pocket orchid,hard-leaved pocket orchid,0.999754011631012,True
+1549,hard-leaved pocket orchid,hard-leaved pocket orchid,1.0,True
+1550,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9999998807907104,True
+1551,hard-leaved pocket orchid,moon orchid,0.4441770911216736,False
+1552,hard-leaved pocket orchid,hard-leaved pocket orchid,0.9999469518661499,True
+1553,english marigold,english marigold,0.9989349246025085,True
+1554,english marigold,orange dahlia,0.9999992847442627,False
+1555,english marigold,english marigold,0.7772997617721558,True
+1556,english marigold,black-eyed susan,0.9964834451675415,False
+1557,english marigold,english marigold,0.9999994039535522,True
+1558,english marigold,black-eyed susan,0.4988324046134949,False
+1559,english marigold,gazania,0.27151328325271606,False
+1560,english marigold,english marigold,0.9990885257720947,True
+1561,english marigold,english marigold,0.9999997615814209,True
+1562,english marigold,common dandelion,0.20656874775886536,False
+1563,english marigold,english marigold,0.8048067092895508,True
+1564,english marigold,oxeye daisy,0.9974307417869568,False
+1565,english marigold,english marigold,0.9999986886978149,True
+1566,english marigold,english marigold,1.0,True
+1567,english marigold,english marigold,0.9304548501968384,True
+1568,english marigold,english marigold,0.9947799444198608,True
+1569,english marigold,orange dahlia,0.9999996423721313,False
+1570,english marigold,english marigold,1.0,True
+1571,english marigold,black-eyed susan,1.0,False
+1572,english marigold,gazania,0.6770745515823364,False
+1573,stemless gentian,stemless gentian,0.9995668530464172,True
+1574,stemless gentian,stemless gentian,0.9999998807907104,True
+1575,stemless gentian,stemless gentian,0.999994158744812,True
+1576,stemless gentian,stemless gentian,1.0,True
+1577,stemless gentian,stemless gentian,1.0,True
+1578,stemless gentian,stemless gentian,0.9941086769104004,True
+1579,stemless gentian,stemless gentian,0.9999998807907104,True
+1580,stemless gentian,stemless gentian,1.0,True
+1581,stemless gentian,stemless gentian,0.8669103980064392,True
+1582,stemless gentian,stemless gentian,1.0,True
+1583,stemless gentian,stemless gentian,0.3595755100250244,True
+1584,stemless gentian,stemless gentian,0.9938279986381531,True
+1585,stemless gentian,stemless gentian,0.9999997615814209,True
+1586,stemless gentian,stemless gentian,0.9999953508377075,True
+1587,stemless gentian,stemless gentian,0.9983381032943726,True
+1588,stemless gentian,stemless gentian,0.6091485023498535,True
+1589,stemless gentian,stemless gentian,1.0,True
+1590,stemless gentian,stemless gentian,1.0,True
+1591,stemless gentian,stemless gentian,1.0,True
+1592,stemless gentian,stemless gentian,1.0,True
+1593,tree poppy,tree poppy,1.0,True
+1594,tree poppy,tree poppy,0.9999960660934448,True
+1595,tree poppy,tree poppy,0.9999997615814209,True
+1596,tree poppy,tree poppy,0.9999996423721313,True
+1597,tree poppy,tree poppy,0.9999436140060425,True
+1598,tree poppy,tree poppy,0.9999881982803345,True
+1599,tree poppy,tree poppy,1.0,True
+1600,tree poppy,tree poppy,0.7221221923828125,True
+1601,tree poppy,tree poppy,0.9999996423721313,True
+1602,tree poppy,tree poppy,0.9998224377632141,True
+1603,tree poppy,tree poppy,0.9999712705612183,True
+1604,tree poppy,tree poppy,0.9921918511390686,True
+1605,tree poppy,tree poppy,0.9646893739700317,True
+1606,tree poppy,tree poppy,0.9999974966049194,True
+1607,tree poppy,tree poppy,1.0,True
+1608,tree poppy,tree poppy,0.9999375343322754,True
+1609,tree poppy,tree poppy,0.9999998807907104,True
+1610,tree poppy,tree poppy,0.8399232029914856,True
+1611,tree poppy,tree poppy,0.9990137815475464,True
+1612,pincushion flower,pincushion flower,0.9543797969818115,True
+1613,pincushion flower,pincushion flower,0.9999672174453735,True
+1614,pincushion flower,pincushion flower,0.9999997615814209,True
+1615,pincushion flower,pincushion flower,1.0,True
+1616,pincushion flower,pincushion flower,0.9999065399169922,True
+1617,pincushion flower,pincushion flower,0.9958059787750244,True
+1618,pincushion flower,pincushion flower,1.0,True
+1619,pincushion flower,pincushion flower,1.0,True
+1620,pincushion flower,pincushion flower,0.8816648125648499,True
+1621,pincushion flower,pincushion flower,1.0,True
+1622,pincushion flower,pincushion flower,0.5234194993972778,True
+1623,pincushion flower,pincushion flower,0.9999175071716309,True
+1624,pincushion flower,pincushion flower,1.0,True
+1625,pincushion flower,pincushion flower,1.0,True
+1626,pincushion flower,pincushion flower,0.9999954700469971,True
+1627,pincushion flower,pincushion flower,0.996405839920044,True
+1628,pincushion flower,pincushion flower,1.0,True
+1629,sunflower,sunflower,1.0,True
+1630,sunflower,sunflower,1.0,True
+1631,sunflower,sunflower,1.0,True
+1632,sunflower,sunflower,1.0,True
+1633,sunflower,sunflower,0.9999998807907104,True
+1634,sunflower,black-eyed susan,0.8872045874595642,False
+1635,sunflower,sunflower,0.9995682835578918,True
+1636,sunflower,sunflower,1.0,True
+1637,sunflower,sunflower,1.0,True
+1638,sunflower,black-eyed susan,1.0,False
+1639,sunflower,sunflower,1.0,True
+1640,sunflower,sunflower,1.0,True
+1641,sunflower,sunflower,0.9728111624717712,True
+1642,sunflower,sunflower,0.9883108139038086,True
+1643,sunflower,sunflower,1.0,True
+1644,sunflower,sunflower,0.705378532409668,True
+1645,sunflower,sunflower,1.0,True
+1646,sunflower,sunflower,1.0,True
+1647,sunflower,sunflower,1.0,True
+1648,magnolia,magnolia,1.0,True
+1649,magnolia,magnolia,1.0,True
+1650,magnolia,magnolia,1.0,True
+1651,magnolia,magnolia,1.0,True
+1652,magnolia,magnolia,0.9999271631240845,True
+1653,magnolia,magnolia,0.999996542930603,True
+1654,magnolia,magnolia,1.0,True
+1655,magnolia,magnolia,1.0,True
+1656,magnolia,magnolia,0.9999915361404419,True
+1657,magnolia,magnolia,1.0,True
+1658,magnolia,magnolia,1.0,True
+1659,magnolia,magnolia,1.0,True
+1660,magnolia,magnolia,0.9999998807907104,True
+1661,magnolia,magnolia,1.0,True
+1662,magnolia,magnolia,1.0,True
+1663,magnolia,magnolia,1.0,True
+1664,magnolia,magnolia,1.0,True
+1665,magnolia,magnolia,1.0,True
+1666,osteospermum,osteospermum,1.0,True
+1667,osteospermum,osteospermum,1.0,True
+1668,osteospermum,osteospermum,1.0,True
+1669,osteospermum,osteospermum,1.0,True
+1670,osteospermum,osteospermum,1.0,True
+1671,osteospermum,osteospermum,1.0,True
+1672,osteospermum,osteospermum,1.0,True
+1673,osteospermum,osteospermum,1.0,True
+1674,osteospermum,osteospermum,1.0,True
+1675,osteospermum,osteospermum,1.0,True
+1676,osteospermum,osteospermum,1.0,True
+1677,osteospermum,osteospermum,1.0,True
+1678,osteospermum,osteospermum,1.0,True
+1679,osteospermum,osteospermum,1.0,True
+1680,osteospermum,osteospermum,1.0,True
+1681,osteospermum,osteospermum,1.0,True
+1682,osteospermum,osteospermum,1.0,True
+1683,osteospermum,osteospermum,1.0,True
+1684,osteospermum,osteospermum,1.0,True
+1685,garden phlox,garden phlox,1.0,True
+1686,garden phlox,garden phlox,1.0,True
+1687,garden phlox,garden phlox,0.9997826218605042,True
+1688,garden phlox,garden phlox,1.0,True
+1689,garden phlox,garden phlox,0.9999732971191406,True
+1690,garden phlox,garden phlox,0.9999696016311646,True
+1691,garden phlox,garden phlox,1.0,True
+1692,garden phlox,garden phlox,0.9998544454574585,True
+1693,garden phlox,gaura,0.9176270365715027,False
+1694,garden phlox,garden phlox,0.9999568462371826,True
+1695,garden phlox,garden phlox,0.9995416402816772,True
+1696,garden phlox,garden phlox,1.0,True
+1697,garden phlox,garden phlox,1.0,True
+1698,garden phlox,garden phlox,0.9999991655349731,True
+1699,sweet pea,morning glory,0.8854067921638489,False
+1700,sweet pea,sweet pea,0.9998722076416016,True
+1701,sweet pea,sweet pea,0.7076365351676941,True
+1702,sweet pea,sweet pea,0.6142536401748657,True
+1703,sweet pea,rose,0.999843955039978,False
+1704,sweet pea,sweet pea,0.9996848106384277,True
+1705,sweet pea,sweet pea,0.9999979734420776,True
+1706,sweet pea,canna lily,0.8235070109367371,False
+1707,sweet pea,sweet pea,0.9814586043357849,True
+1708,sweet pea,sweet pea,0.9685074090957642,True
+1709,sweet pea,sweet pea,0.9578769207000732,True
+1710,sweet pea,sweet pea,0.5372571349143982,True
+1711,sweet pea,rose,0.9260293245315552,False
+1712,sweet pea,sweet pea,0.9262185096740723,True
+1713,sweet pea,sweet pea,0.9897984266281128,True
+1714,sweet pea,garden phlox,0.8257427215576172,False
+1715,sweet pea,sweet pea,0.9971625208854675,True
+1716,daffodil,daffodil,1.0,True
+1717,daffodil,daffodil,0.8322106003761292,True
+1718,daffodil,daffodil,0.9998726844787598,True
+1719,daffodil,daffodil,1.0,True
+1720,daffodil,daffodil,0.9999998807907104,True
+1721,daffodil,daffodil,0.9999805688858032,True
+1722,daffodil,daffodil,1.0,True
+1723,daffodil,daffodil,1.0,True
+1724,daffodil,daffodil,0.9999905824661255,True
+1725,daffodil,daffodil,1.0,True
+1726,daffodil,daffodil,1.0,True
+1727,daffodil,daffodil,1.0,True
+1728,daffodil,daffodil,1.0,True
+1729,daffodil,daffodil,1.0,True
+1730,daffodil,daffodil,1.0,True
+1731,daffodil,daffodil,0.562176525592804,True
+1732,daffodil,daffodil,1.0,True
+1733,king protea,king protea,1.0,True
+1734,king protea,king protea,0.9999984502792358,True
+1735,king protea,king protea,1.0,True
+1736,king protea,king protea,0.5310096740722656,True
+1737,king protea,king protea,1.0,True
+1738,king protea,king protea,1.0,True
+1739,king protea,king protea,1.0,True
+1740,king protea,king protea,1.0,True
+1741,king protea,king protea,1.0,True
+1742,king protea,king protea,0.9999958276748657,True
+1743,king protea,king protea,1.0,True
+1744,king protea,king protea,1.0,True
+1745,king protea,king protea,0.9914175271987915,True
+1746,king protea,king protea,1.0,True
+1747,king protea,king protea,1.0,True
+1748,great masterwort,sweet william,0.19958436489105225,False
+1749,great masterwort,great masterwort,1.0,True
+1750,great masterwort,great masterwort,0.9965115189552307,True
+1751,great masterwort,great masterwort,1.0,True
+1752,great masterwort,great masterwort,0.9999984502792358,True
+1753,great masterwort,great masterwort,1.0,True
+1754,great masterwort,great masterwort,0.973839282989502,True
+1755,great masterwort,great masterwort,0.9999997615814209,True
+1756,great masterwort,great masterwort,0.9999980926513672,True
+1757,great masterwort,great masterwort,1.0,True
+1758,great masterwort,great masterwort,0.9999996423721313,True
+1759,great masterwort,great masterwort,1.0,True
+1760,great masterwort,great masterwort,1.0,True
+1761,great masterwort,great masterwort,1.0,True
+1762,great masterwort,great masterwort,1.0,True
+1763,great masterwort,great masterwort,0.9983925223350525,True
+1764,great masterwort,great masterwort,1.0,True
+1765,black-eyed susan,black-eyed susan,1.0,True
+1766,black-eyed susan,black-eyed susan,1.0,True
+1767,black-eyed susan,black-eyed susan,1.0,True
+1768,black-eyed susan,black-eyed susan,1.0,True
+1769,black-eyed susan,black-eyed susan,1.0,True
+1770,black-eyed susan,black-eyed susan,1.0,True
+1771,black-eyed susan,black-eyed susan,1.0,True
+1772,black-eyed susan,black-eyed susan,1.0,True
+1773,black-eyed susan,black-eyed susan,1.0,True
+1774,black-eyed susan,black-eyed susan,1.0,True
+1775,black-eyed susan,black-eyed susan,1.0,True
+1776,black-eyed susan,black-eyed susan,1.0,True
+1777,black-eyed susan,black-eyed susan,1.0,True
+1778,black-eyed susan,black-eyed susan,1.0,True
+1779,black-eyed susan,black-eyed susan,1.0,True
+1780,black-eyed susan,black-eyed susan,1.0,True
+1781,bearded iris,canna lily,0.579142689704895,False
+1782,bearded iris,bearded iris,0.9999994039535522,True
+1783,bearded iris,bearded iris,0.9998670816421509,True
+1784,bearded iris,bearded iris,1.0,True
+1785,bearded iris,monkshood,0.4627768099308014,False
+1786,bearded iris,bearded iris,0.9994315505027771,True
+1787,bearded iris,bearded iris,0.9998724460601807,True
+1788,bearded iris,bearded iris,1.0,True
+1789,bearded iris,bearded iris,1.0,True
+1790,bearded iris,bearded iris,0.9018234014511108,True
+1791,bearded iris,bolero deep blue,0.7330014109611511,False
+1792,bearded iris,bearded iris,0.999995231628418,True
+1793,bearded iris,bearded iris,1.0,True
+1794,bearded iris,bearded iris,0.9999998807907104,True
+1795,bearded iris,bearded iris,1.0,True
+1796,bearded iris,bearded iris,1.0,True
+1797,windflower,windflower,1.0,True
+1798,windflower,windflower,1.0,True
+1799,windflower,windflower,1.0,True
+1800,windflower,windflower,1.0,True
+1801,windflower,windflower,1.0,True
+1802,windflower,windflower,1.0,True
+1803,windflower,oxeye daisy,0.9574637413024902,False
+1804,windflower,windflower,1.0,True
+1805,windflower,windflower,0.9999984502792358,True
+1806,windflower,windflower,1.0,True
+1807,windflower,windflower,1.0,True
+1808,windflower,windflower,1.0,True
+1809,windflower,windflower,0.9999998807907104,True
+1810,windflower,windflower,1.0,True
+1811,windflower,windflower,1.0,True
+1812,windflower,windflower,0.9999996423721313,True
+1813,ball moss,siam tulip,0.46594005823135376,False
+1814,ball moss,ball moss,0.9353534579277039,True
+1815,ball moss,morning glory,0.47844457626342773,False
+1816,ball moss,king protea,0.26383042335510254,False
+1817,ball moss,prince of wales feathers,0.24562768638134003,False
+1818,ball moss,morning glory,0.9967656135559082,False
+1819,ball moss,siam tulip,0.39050281047821045,False
+1820,ball moss,siam tulip,0.3630683720111847,False
+1821,ball moss,ball moss,0.5103858709335327,True
+1822,ball moss,stemless gentian,0.4965647757053375,False
+1823,ball moss,bromelia,0.37230679392814636,False
+1824,ball moss,morning glory,0.9683284163475037,False
+1825,ball moss,ball moss,0.9996956586837769,True
+1826,ball moss,bromelia,0.7590133547782898,False
+1827,spear thistle,spear thistle,0.9999948740005493,True
+1828,spear thistle,spear thistle,1.0,True
+1829,spear thistle,spear thistle,0.9999997615814209,True
+1830,spear thistle,spear thistle,1.0,True
+1831,spear thistle,spear thistle,0.9221014976501465,True
+1832,spear thistle,spear thistle,0.9703532457351685,True
+1833,spear thistle,spear thistle,1.0,True
+1834,spear thistle,spear thistle,0.999998927116394,True
+1835,spear thistle,spear thistle,0.9987932443618774,True
+1836,spear thistle,spear thistle,1.0,True
+1837,spear thistle,spear thistle,0.9999980926513672,True
+1838,spear thistle,spear thistle,0.9808610081672668,True
+1839,spear thistle,spear thistle,0.9821012616157532,True
+1840,spear thistle,spear thistle,1.0,True
+1841,silverbush,silverbush,1.0,True
+1842,silverbush,silverbush,1.0,True
+1843,silverbush,silverbush,1.0,True
+1844,silverbush,silverbush,1.0,True
+1845,silverbush,silverbush,1.0,True
+1846,silverbush,silverbush,1.0,True
+1847,silverbush,silverbush,1.0,True
+1848,silverbush,silverbush,1.0,True
+1849,silverbush,silverbush,1.0,True
+1850,silverbush,silverbush,1.0,True
+1851,silverbush,silverbush,1.0,True
+1852,silverbush,silverbush,1.0,True
+1853,silverbush,silverbush,1.0,True
+1854,silverbush,silverbush,1.0,True
+1855,silverbush,silverbush,1.0,True
+1856,silverbush,silverbush,1.0,True
+1857,balloon flower,balloon flower,0.9910803437232971,True
+1858,balloon flower,balloon flower,1.0,True
+1859,balloon flower,balloon flower,1.0,True
+1860,balloon flower,balloon flower,1.0,True
+1861,balloon flower,balloon flower,0.9999998807907104,True
+1862,balloon flower,balloon flower,0.9983329176902771,True
+1863,balloon flower,balloon flower,1.0,True
+1864,balloon flower,balloon flower,1.0,True
+1865,balloon flower,wild pansy,0.6598458290100098,False
+1866,balloon flower,balloon flower,1.0,True
+1867,balloon flower,balloon flower,0.9999592304229736,True
+1868,balloon flower,balloon flower,0.9999992847442627,True
+1869,balloon flower,balloon flower,0.9994182586669922,True
+1870,balloon flower,balloon flower,0.9928359389305115,True
+1871,balloon flower,balloon flower,0.9950706958770752,True
+1872,oxeye daisy,oxeye daisy,1.0,True
+1873,oxeye daisy,oxeye daisy,1.0,True
+1874,oxeye daisy,oxeye daisy,1.0,True
+1875,oxeye daisy,oxeye daisy,0.9999772310256958,True
+1876,oxeye daisy,oxeye daisy,1.0,True
+1877,oxeye daisy,oxeye daisy,1.0,True
+1878,oxeye daisy,oxeye daisy,1.0,True
+1879,oxeye daisy,oxeye daisy,1.0,True
+1880,oxeye daisy,oxeye daisy,1.0,True
+1881,oxeye daisy,oxeye daisy,1.0,True
+1882,oxeye daisy,oxeye daisy,1.0,True
+1883,oxeye daisy,oxeye daisy,1.0,True
+1884,oxeye daisy,oxeye daisy,1.0,True
+1885,oxeye daisy,oxeye daisy,1.0,True
+1886,oxeye daisy,oxeye daisy,1.0,True
+1887,cautleya spicata,cautleya spicata,1.0,True
+1888,cautleya spicata,cautleya spicata,1.0,True
+1889,cautleya spicata,cautleya spicata,1.0,True
+1890,cautleya spicata,cautleya spicata,1.0,True
+1891,cautleya spicata,cautleya spicata,1.0,True
+1892,cautleya spicata,cautleya spicata,1.0,True
+1893,cautleya spicata,cautleya spicata,1.0,True
+1894,cautleya spicata,cautleya spicata,1.0,True
+1895,cautleya spicata,cautleya spicata,1.0,True
+1896,cautleya spicata,cautleya spicata,1.0,True
+1897,cautleya spicata,cautleya spicata,1.0,True
+1898,cautleya spicata,cautleya spicata,1.0,True
+1899,cautleya spicata,cautleya spicata,1.0,True
+1900,cautleya spicata,cautleya spicata,1.0,True
+1901,cautleya spicata,cautleya spicata,1.0,True
+1902,common dandelion,common dandelion,1.0,True
+1903,common dandelion,common dandelion,1.0,True
+1904,common dandelion,common dandelion,1.0,True
+1905,common dandelion,common dandelion,1.0,True
+1906,common dandelion,common dandelion,0.9980277419090271,True
+1907,common dandelion,common dandelion,1.0,True
+1908,common dandelion,common dandelion,1.0,True
+1909,common dandelion,common dandelion,1.0,True
+1910,common dandelion,common dandelion,0.7839589715003967,True
+1911,common dandelion,common dandelion,1.0,True
+1912,common dandelion,common dandelion,1.0,True
+1913,common dandelion,common dandelion,1.0,True
+1914,common dandelion,common dandelion,1.0,True
+1915,common dandelion,common dandelion,1.0,True
+1916,common dandelion,common dandelion,0.695539116859436,True
+1917,common dandelion,common dandelion,0.9740425944328308,True
+1918,common dandelion,common dandelion,1.0,True
+1919,common dandelion,common dandelion,1.0,True
+1920,common dandelion,common dandelion,1.0,True
+1921,common dandelion,common dandelion,1.0,True
+1922,common dandelion,common dandelion,0.9999545812606812,True
+1923,common dandelion,common dandelion,0.9999786615371704,True
+1924,common dandelion,common dandelion,1.0,True
+1925,common dandelion,common dandelion,1.0,True
+1926,common dandelion,common dandelion,1.0,True
+1927,common dandelion,common dandelion,0.9825555086135864,True
+1928,common dandelion,common dandelion,1.0,True
+1929,common dandelion,common dandelion,1.0,True
+1930,yellow iris,yellow iris,1.0,True
+1931,yellow iris,yellow iris,0.9993335604667664,True
+1932,yellow iris,yellow iris,1.0,True
+1933,yellow iris,yellow iris,1.0,True
+1934,yellow iris,yellow iris,1.0,True
+1935,yellow iris,yellow iris,1.0,True
+1936,yellow iris,yellow iris,1.0,True
+1937,yellow iris,yellow iris,1.0,True
+1938,yellow iris,yellow iris,0.6334531307220459,True
+1939,yellow iris,yellow iris,0.9999908208847046,True
+1940,yellow iris,yellow iris,0.9999995231628418,True
+1941,yellow iris,yellow iris,0.9999998807907104,True
+1942,yellow iris,yellow iris,1.0,True
+1943,yellow iris,yellow iris,0.42793595790863037,True
+1944,yellow iris,yellow iris,0.9982067346572876,True
+1945,monkshood,monkshood,0.9999964237213135,True
+1946,monkshood,monkshood,0.999982476234436,True
+1947,monkshood,monkshood,0.999996542930603,True
+1948,monkshood,monkshood,0.9999997615814209,True
+1949,monkshood,monkshood,0.9999524354934692,True
+1950,monkshood,monkshood,0.9999996423721313,True
+1951,monkshood,monkshood,1.0,True
+1952,monkshood,monkshood,0.9999997615814209,True
+1953,monkshood,monkshood,0.999922513961792,True
+1954,monkshood,monkshood,1.0,True
+1955,monkshood,monkshood,0.998346209526062,True
+1956,monkshood,monkshood,0.9999995231628418,True
+1957,monkshood,monkshood,0.9999868869781494,True
+1958,monkshood,monkshood,0.9994562268257141,True
+1959,love in the mist,mexican aster,0.5823307037353516,False
+1960,love in the mist,love in the mist,0.9965929388999939,True
+1961,love in the mist,love in the mist,1.0,True
+1962,love in the mist,love in the mist,1.0,True
+1963,love in the mist,love in the mist,0.9219211935997009,True
+1964,love in the mist,love in the mist,1.0,True
+1965,love in the mist,love in the mist,1.0,True
+1966,love in the mist,love in the mist,0.999836802482605,True
+1967,love in the mist,love in the mist,0.9977381229400635,True
+1968,love in the mist,love in the mist,1.0,True
+1969,love in the mist,love in the mist,0.9889700412750244,True
+1970,love in the mist,love in the mist,0.999727189540863,True
+1971,love in the mist,columbine,0.6327352523803711,False
+1972,love in the mist,love in the mist,0.9999923706054688,True
+1973,corn poppy,corn poppy,1.0,True
+1974,corn poppy,corn poppy,0.9999916553497314,True
+1975,corn poppy,corn poppy,0.9999915361404419,True
+1976,corn poppy,corn poppy,1.0,True
+1977,corn poppy,corn poppy,1.0,True
+1978,corn poppy,corn poppy,1.0,True
+1979,corn poppy,corn poppy,1.0,True
+1980,corn poppy,corn poppy,0.7706913948059082,True
+1981,corn poppy,corn poppy,1.0,True
+1982,corn poppy,corn poppy,1.0,True
+1983,corn poppy,corn poppy,1.0,True
+1984,corn poppy,corn poppy,1.0,True
+1985,corn poppy,corn poppy,1.0,True
+1986,grape hyacinth,grape hyacinth,0.9999986886978149,True
+1987,grape hyacinth,grape hyacinth,1.0,True
+1988,grape hyacinth,grape hyacinth,0.9762791991233826,True
+1989,grape hyacinth,grape hyacinth,1.0,True
+1990,grape hyacinth,grape hyacinth,1.0,True
+1991,grape hyacinth,grape hyacinth,1.0,True
+1992,grape hyacinth,grape hyacinth,0.9999996423721313,True
+1993,grape hyacinth,grape hyacinth,1.0,True
+1994,grape hyacinth,grape hyacinth,1.0,True
+1995,grape hyacinth,grape hyacinth,0.999996542930603,True
+1996,grape hyacinth,grape hyacinth,0.998737633228302,True
+1997,grape hyacinth,grape hyacinth,0.9999954700469971,True
+1998,grape hyacinth,grape hyacinth,1.0,True
+1999,canterbury bells,canterbury bells,0.9623950719833374,True
+2000,canterbury bells,monkshood,0.5884594321250916,False
+2001,canterbury bells,canterbury bells,0.9563072919845581,True
+2002,canterbury bells,canterbury bells,0.999991774559021,True
+2003,canterbury bells,canterbury bells,0.9798730611801147,True
+2004,canterbury bells,monkshood,0.9993181228637695,False
+2005,canterbury bells,monkshood,0.9637095928192139,False
+2006,canterbury bells,canterbury bells,0.508022129535675,True
+2007,canterbury bells,canterbury bells,0.961847722530365,True
+2008,canterbury bells,wild pansy,0.2743302583694458,False
+2009,canterbury bells,monkshood,0.7946140170097351,False
+2010,canterbury bells,monkshood,0.9999855756759644,False
+2011,globe-flower,globe-flower,0.38982081413269043,True
+2012,globe-flower,californian poppy,0.9988855719566345,False
+2013,globe-flower,californian poppy,0.7162764072418213,False
+2014,globe-flower,globe-flower,0.6369266510009766,True
+2015,globe-flower,globe-flower,0.9672291278839111,True
+2016,globe-flower,globe-flower,0.9965981841087341,True
+2017,globe-flower,globe-flower,0.9997565150260925,True
+2018,globe-flower,globe-flower,1.0,True
+2019,globe-flower,globe-flower,0.9964559674263,True
+2020,globe-flower,daffodil,0.46888381242752075,False
+2021,globe-flower,rose,0.7681522369384766,False
+2022,globe-flower,spring crocus,0.4008862376213074,False
+2023,globe-flower,globe-flower,0.8753434419631958,True
+2024,toad lily,toad lily,0.9999940395355225,True
+2025,toad lily,toad lily,0.9501562118530273,True
+2026,toad lily,toad lily,1.0,True
+2027,toad lily,toad lily,1.0,True
+2028,toad lily,toad lily,1.0,True
+2029,toad lily,toad lily,1.0,True
+2030,toad lily,toad lily,1.0,True
+2031,toad lily,toad lily,1.0,True
+2032,toad lily,toad lily,1.0,True
+2033,toad lily,toad lily,1.0,True
+2034,toad lily,toad lily,1.0,True
+2035,toad lily,toad lily,1.0,True
+2036,toad lily,toad lily,1.0,True
+2037,pink primrose,tree mallow,0.9669131636619568,False
+2038,pink primrose,pink primrose,0.8448957204818726,True
+2039,pink primrose,tree mallow,0.9950946569442749,False
+2040,pink primrose,pink primrose,0.962234377861023,True
+2041,pink primrose,pink primrose,0.990958571434021,True
+2042,pink primrose,pink primrose,0.9997991919517517,True
+2043,pink primrose,pink primrose,0.7449288964271545,True
+2044,pink primrose,pink primrose,0.6813244223594666,True
+2045,pink primrose,pink primrose,0.9999996423721313,True
+2046,pink primrose,pink primrose,0.9909765124320984,True
+2047,pink primrose,sweet william,0.9942681789398193,False
+2048,pink primrose,pink primrose,0.7155919075012207,True
+2049,fire lily,fire lily,0.778041660785675,True
+2050,fire lily,fire lily,0.9999473094940186,True
+2051,fire lily,fire lily,0.9998736381530762,True
+2052,fire lily,fire lily,0.6773852705955505,True
+2053,fire lily,fire lily,0.9888155460357666,True
+2054,fire lily,fire lily,0.49311673641204834,True
+2055,fire lily,fire lily,0.9999943971633911,True
+2056,fire lily,fire lily,0.999970555305481,True
+2057,fire lily,fire lily,0.6933713555335999,True
+2058,fire lily,fire lily,0.991904079914093,True
+2059,fire lily,fire lily,0.9823936223983765,True
+2060,fire lily,fire lily,0.9977632761001587,True
+2061,red ginger,red ginger,1.0,True
+2062,red ginger,red ginger,0.9999926090240479,True
+2063,red ginger,red ginger,0.9260511994361877,True
+2064,red ginger,red ginger,0.8122051954269409,True
+2065,red ginger,red ginger,0.9999998807907104,True
+2066,red ginger,red ginger,1.0,True
+2067,red ginger,red ginger,0.9882828593254089,True
+2068,red ginger,red ginger,0.9999971389770508,True
+2069,red ginger,red ginger,0.9998003840446472,True
+2070,red ginger,red ginger,0.8645361661911011,True
+2071,red ginger,red ginger,0.9770172834396362,True
+2072,red ginger,red ginger,0.9987528324127197,True
+2073,red ginger,red ginger,0.9167593121528625,True
+2074,prince of wales feathers,prince of wales feathers,1.0,True
+2075,prince of wales feathers,prince of wales feathers,1.0,True
+2076,prince of wales feathers,prince of wales feathers,1.0,True
+2077,prince of wales feathers,prince of wales feathers,1.0,True
+2078,prince of wales feathers,prince of wales feathers,1.0,True
+2079,prince of wales feathers,prince of wales feathers,0.8862444758415222,True
+2080,prince of wales feathers,prince of wales feathers,0.9994561076164246,True
+2081,prince of wales feathers,prince of wales feathers,1.0,True
+2082,prince of wales feathers,prince of wales feathers,1.0,True
+2083,prince of wales feathers,prince of wales feathers,1.0,True
+2084,prince of wales feathers,prince of wales feathers,1.0,True
+2085,prince of wales feathers,prince of wales feathers,1.0,True
+2086,carnation,carnation,0.9839299321174622,True
+2087,carnation,carnation,0.512191653251648,True
+2088,carnation,carnation,0.7236927151679993,True
+2089,carnation,azalea,0.36637791991233826,False
+2090,carnation,carnation,0.9916889071464539,True
+2091,carnation,carnation,0.8127842545509338,True
+2092,carnation,bishop of llandaff,1.0,False
+2093,carnation,carnation,0.8708263039588928,True
+2094,carnation,carnation,0.9999754428863525,True
+2095,carnation,carnation,0.9681416749954224,True
+2096,carnation,carnation,0.7980086803436279,True
+2097,carnation,carnation,0.9925165772438049,True
+2098,carnation,carnation,0.9759287238121033,True
+2099,carnation,carnation,0.9999998807907104,True
+2100,carnation,pincushion flower,0.39050987362861633,False
+2101,carnation,carnation,0.7220577597618103,True
+2102,mexican aster,mexican aster,1.0,True
+2103,mexican aster,osteospermum,0.793105959892273,False
+2104,mexican aster,mexican aster,0.9999469518661499,True
+2105,mexican aster,mexican aster,0.9996429681777954,True
+2106,mexican aster,mexican aster,1.0,True
+2107,mexican aster,mexican aster,0.9988304972648621,True
+2108,mexican aster,mexican aster,0.9999990463256836,True
+2109,mexican aster,mexican aster,0.999997615814209,True
+2110,mexican aster,osteospermum,1.0,False
+2111,mexican aster,mexican aster,1.0,True
+2112,mexican aster,pink primrose,0.41106167435646057,False
+2113,mexican aster,osteospermum,0.9959298968315125,False
+2114,alpine sea holly,alpine sea holly,0.9895706176757812,True
+2115,alpine sea holly,alpine sea holly,1.0,True
+2116,alpine sea holly,alpine sea holly,0.9999994039535522,True
+2117,alpine sea holly,alpine sea holly,0.9974653720855713,True
+2118,alpine sea holly,alpine sea holly,0.9999997615814209,True
+2119,alpine sea holly,alpine sea holly,1.0,True
+2120,alpine sea holly,alpine sea holly,1.0,True
+2121,alpine sea holly,alpine sea holly,1.0,True
+2122,alpine sea holly,alpine sea holly,0.7490599155426025,True
+2123,alpine sea holly,alpine sea holly,1.0,True
+2124,alpine sea holly,alpine sea holly,0.9999996423721313,True
+2125,alpine sea holly,alpine sea holly,1.0,True
+2126,siam tulip,siam tulip,0.8219223022460938,True
+2127,siam tulip,siam tulip,0.9999974966049194,True
+2128,siam tulip,siam tulip,0.9998888969421387,True
+2129,siam tulip,siam tulip,0.9426568150520325,True
+2130,siam tulip,siam tulip,0.9127330183982849,True
+2131,siam tulip,siam tulip,0.6076632142066956,True
+2132,siam tulip,siam tulip,1.0,True
+2133,siam tulip,siam tulip,1.0,True
+2134,siam tulip,siam tulip,0.9998062252998352,True
+2135,siam tulip,cautleya spicata,0.6833909749984741,False
+2136,siam tulip,siam tulip,1.0,True
+2137,siam tulip,siam tulip,0.9728547930717468,True
+2138,siam tulip,siam tulip,0.9999712705612183,True
+2139,spring crocus,spring crocus,0.9991414546966553,True
+2140,spring crocus,spring crocus,0.9731189012527466,True
+2141,spring crocus,spring crocus,0.9999839067459106,True
+2142,spring crocus,spring crocus,0.9999994039535522,True
+2143,spring crocus,spring crocus,0.9988394379615784,True
+2144,spring crocus,spring crocus,0.9998894929885864,True
+2145,spring crocus,spring crocus,0.9999880790710449,True
+2146,spring crocus,spring crocus,1.0,True
+2147,spring crocus,spring crocus,0.9999923706054688,True
+2148,spring crocus,spring crocus,0.9999743700027466,True
+2149,spring crocus,spring crocus,0.9999619722366333,True
+2150,spring crocus,spring crocus,0.9999996423721313,True
+2151,spring crocus,spring crocus,1.0,True
+2152,globe thistle,globe thistle,1.0,True
+2153,globe thistle,globe thistle,1.0,True
+2154,globe thistle,globe thistle,1.0,True
+2155,globe thistle,globe thistle,1.0,True
+2156,globe thistle,globe thistle,0.999997615814209,True
+2157,globe thistle,globe thistle,0.9999994039535522,True
+2158,globe thistle,globe thistle,1.0,True
+2159,globe thistle,globe thistle,0.9998036026954651,True
+2160,globe thistle,globe thistle,1.0,True
+2161,globe thistle,globe thistle,0.9999884366989136,True
+2162,globe thistle,globe thistle,0.9999109506607056,True
+2163,globe thistle,globe thistle,1.0,True
+2164,globe thistle,globe thistle,0.9999791383743286,True
+2165,globe thistle,globe thistle,1.0,True
+2166,bolero deep blue,bolero deep blue,1.0,True
+2167,bolero deep blue,wild pansy,0.6384757161140442,False
+2168,bolero deep blue,bolero deep blue,1.0,True
+2169,bolero deep blue,bolero deep blue,0.9999147653579712,True
+2170,bolero deep blue,bolero deep blue,0.9717506170272827,True
+2171,bolero deep blue,bolero deep blue,0.9999498128890991,True
+2172,bolero deep blue,canterbury bells,0.47506681084632874,False
+2173,bolero deep blue,bolero deep blue,0.9994413256645203,True
+2174,bolero deep blue,bolero deep blue,0.9996821880340576,True
+2175,bolero deep blue,bolero deep blue,0.9852389097213745,True
+2176,bolero deep blue,bolero deep blue,0.9999964237213135,True
+2177,bolero deep blue,bolero deep blue,0.9999983310699463,True
+2178,tiger lily,tiger lily,0.9999773502349854,True
+2179,tiger lily,tiger lily,1.0,True
+2180,tiger lily,tiger lily,0.9999063014984131,True
+2181,tiger lily,tiger lily,1.0,True
+2182,tiger lily,tiger lily,1.0,True
+2183,tiger lily,tiger lily,0.8382555246353149,True
+2184,tiger lily,tiger lily,0.999750554561615,True
+2185,tiger lily,tiger lily,0.9897799491882324,True
+2186,tiger lily,tiger lily,0.9999979734420776,True
+2187,tiger lily,hippeastrum,0.49171197414398193,False
+2188,tiger lily,tiger lily,1.0,True
+2189,tiger lily,tiger lily,0.9999663829803467,True
+2190,tiger lily,tiger lily,1.0,True
+2191,tiger lily,tiger lily,0.9999995231628418,True
+2192,moon orchid,moon orchid,1.0,True
+2193,moon orchid,frangipani,0.9999995231628418,False
+2194,moon orchid,moon orchid,0.9591541886329651,True
+2195,moon orchid,moon orchid,0.9860306978225708,True
+2196,moon orchid,frangipani,0.5926655530929565,False
+2197,moon orchid,magnolia,0.4229835867881775,False
+2198,moon orchid,moon orchid,0.9999998807907104,True
+2199,moon orchid,moon orchid,1.0,True
+2200,moon orchid,moon orchid,0.9999877214431763,True
+2201,moon orchid,moon orchid,0.9999998807907104,True
+2202,moon orchid,moon orchid,1.0,True
+2203,moon orchid,moon orchid,0.9987865090370178,True
+2204,gaura,gaura,1.0,True
+2205,gaura,gaura,1.0,True
+2206,gaura,gaura,1.0,True
+2207,gaura,gaura,1.0,True
+2208,gaura,gaura,1.0,True
+2209,gaura,gaura,1.0,True
+2210,gaura,gaura,0.9985870122909546,True
+2211,gaura,gaura,0.9999998807907104,True
+2212,gaura,gaura,1.0,True
+2213,gaura,gaura,1.0,True
+2214,gaura,gaura,0.9999067783355713,True
+2215,gaura,gaura,1.0,True
+2216,gaura,gaura,0.9924227595329285,True
+2217,gaura,gaura,0.9999988079071045,True
+2218,gaura,gaura,1.0,True
+2219,gaura,gaura,1.0,True
+2220,gaura,gaura,1.0,True
+2221,gaura,gaura,0.9998724460601807,True
+2222,gaura,gaura,1.0,True
+2223,gaura,gaura,1.0,True
+2224,japanese anemone,japanese anemone,0.9954158067703247,True
+2225,japanese anemone,japanese anemone,0.9965135455131531,True
+2226,japanese anemone,japanese anemone,1.0,True
+2227,japanese anemone,japanese anemone,0.9999995231628418,True
+2228,japanese anemone,japanese anemone,1.0,True
+2229,japanese anemone,japanese anemone,1.0,True
+2230,japanese anemone,japanese anemone,0.9999997615814209,True
+2231,japanese anemone,japanese anemone,1.0,True
+2232,japanese anemone,japanese anemone,1.0,True
+2233,japanese anemone,japanese anemone,1.0,True
+2234,japanese anemone,japanese anemone,1.0,True
+2235,japanese anemone,windflower,0.9669090509414673,False
+2236,japanese anemone,japanese anemone,1.0,True
+2237,japanese anemone,japanese anemone,1.0,True
+2238,japanese anemone,japanese anemone,1.0,True
+2239,japanese anemone,japanese anemone,0.93241286277771,True
+2240,foxglove,foxglove,0.9999990463256836,True
+2241,foxglove,foxglove,0.999870777130127,True
+2242,foxglove,foxglove,0.9999817609786987,True
+2243,foxglove,foxglove,0.9999943971633911,True
+2244,foxglove,foxglove,0.9999997615814209,True
+2245,foxglove,foxglove,1.0,True
+2246,foxglove,foxglove,0.9999997615814209,True
+2247,foxglove,foxglove,0.9999996423721313,True
+2248,foxglove,foxglove,1.0,True
+2249,foxglove,foxglove,0.9999842643737793,True
+2250,foxglove,foxglove,1.0,True
+2251,foxglove,foxglove,0.8255418539047241,True
+2252,foxglove,foxglove,0.9995404481887817,True
+2253,foxglove,foxglove,1.0,True
+2254,foxglove,foxglove,1.0,True
+2255,foxglove,foxglove,0.9999998807907104,True
+2256,foxglove,foxglove,1.0,True
+2257,foxglove,foxglove,1.0,True
+2258,foxglove,foxglove,0.9999992847442627,True
+2259,foxglove,foxglove,0.9999915361404419,True
+2260,foxglove,foxglove,0.7687432765960693,True
+2261,foxglove,foxglove,0.9970875382423401,True
+2262,foxglove,foxglove,0.9999977350234985,True
+2263,foxglove,foxglove,1.0,True
+2264,foxglove,foxglove,0.9999586343765259,True
+2265,foxglove,foxglove,1.0,True
+2266,foxglove,foxglove,0.9999998807907104,True
+2267,foxglove,foxglove,1.0,True
+2268,foxglove,foxglove,1.0,True
+2269,foxglove,foxglove,0.6246381402015686,True
+2270,foxglove,foxglove,0.9998185038566589,True
+2271,foxglove,foxglove,1.0,True
+2272,foxglove,foxglove,1.0,True
+2273,foxglove,foxglove,0.9899371862411499,True
+2274,foxglove,foxglove,0.9999480247497559,True
+2275,foxglove,foxglove,0.9457703828811646,True
+2276,foxglove,foxglove,0.9998887777328491,True
+2277,foxglove,foxglove,1.0,True
+2278,foxglove,foxglove,1.0,True
+2279,foxglove,foxglove,1.0,True
+2280,foxglove,foxglove,1.0,True
+2281,foxglove,foxglove,1.0,True
+2282,foxglove,foxglove,1.0,True
+2283,foxglove,foxglove,1.0,True
+2284,foxglove,foxglove,0.9999899864196777,True
+2285,foxglove,foxglove,1.0,True
+2286,foxglove,foxglove,1.0,True
+2287,foxglove,foxglove,1.0,True
+2288,foxglove,foxglove,1.0,True
+2289,bougainvillea,bougainvillea,1.0,True
+2290,bougainvillea,bougainvillea,0.999983549118042,True
+2291,bougainvillea,bougainvillea,0.9999992847442627,True
+2292,bougainvillea,azalea,0.6950438618659973,False
+2293,bougainvillea,bougainvillea,0.874284565448761,True
+2294,bougainvillea,bougainvillea,1.0,True
+2295,bougainvillea,bougainvillea,0.999605119228363,True
+2296,bougainvillea,bougainvillea,0.5794550776481628,True
+2297,bougainvillea,bougainvillea,0.9999979734420776,True
+2298,bougainvillea,bougainvillea,1.0,True
+2299,bougainvillea,bougainvillea,0.5162222981452942,True
+2300,bougainvillea,bougainvillea,0.9999432563781738,True
+2301,bougainvillea,bougainvillea,1.0,True
+2302,bougainvillea,bougainvillea,0.9999995231628418,True
+2303,bougainvillea,bougainvillea,0.9998941421508789,True
+2304,bougainvillea,bougainvillea,0.9999998807907104,True
+2305,bougainvillea,bougainvillea,0.9999963045120239,True
+2306,bougainvillea,bougainvillea,0.9986991882324219,True
+2307,bougainvillea,bougainvillea,1.0,True
+2308,bougainvillea,bougainvillea,0.9984326958656311,True
+2309,bougainvillea,bougainvillea,0.9999998807907104,True
+2310,bougainvillea,bougainvillea,0.9997612833976746,True
+2311,bougainvillea,bougainvillea,0.9999996423721313,True
+2312,bougainvillea,bougainvillea,0.9571211338043213,True
+2313,bougainvillea,bougainvillea,1.0,True
+2314,bougainvillea,bougainvillea,1.0,True
+2315,bougainvillea,bougainvillea,0.9999831914901733,True
+2316,bougainvillea,bougainvillea,0.9785606265068054,True
+2317,bougainvillea,bougainvillea,0.9999997615814209,True
+2318,bougainvillea,bougainvillea,0.9967672824859619,True
+2319,bougainvillea,bougainvillea,0.9999510049819946,True
+2320,bougainvillea,bougainvillea,0.9960407018661499,True
+2321,bougainvillea,bougainvillea,0.9833232760429382,True
+2322,bougainvillea,bougainvillea,1.0,True
+2323,bougainvillea,bougainvillea,0.9999963045120239,True
+2324,bougainvillea,bougainvillea,1.0,True
+2325,bougainvillea,bougainvillea,0.9999991655349731,True
+2326,bougainvillea,bougainvillea,0.9999991655349731,True
+2327,camellia,camellia,1.0,True
+2328,camellia,camellia,0.9709969758987427,True
+2329,camellia,camellia,1.0,True
+2330,camellia,lenten rose,0.8095320463180542,False
+2331,camellia,camellia,0.9999992847442627,True
+2332,camellia,camellia,1.0,True
+2333,camellia,camellia,0.9999997615814209,True
+2334,camellia,camellia,0.9999998807907104,True
+2335,camellia,camellia,0.9999997615814209,True
+2336,camellia,desert-rose,0.32890939712524414,False
+2337,camellia,camellia,1.0,True
+2338,camellia,camellia,1.0,True
+2339,camellia,mallow,0.9205769300460815,False
+2340,camellia,camellia,1.0,True
+2341,camellia,camellia,1.0,True
+2342,camellia,camellia,0.9940885305404663,True
+2343,camellia,camellia,1.0,True
+2344,camellia,camellia,1.0,True
+2345,camellia,camellia,0.9999997615814209,True
+2346,camellia,camellia,1.0,True
+2347,camellia,camellia,1.0,True
+2348,camellia,camellia,1.0,True
+2349,camellia,camellia,0.9983490705490112,True
+2350,camellia,camellia,0.9999501705169678,True
+2351,camellia,windflower,0.3248175084590912,False
+2352,camellia,camellia,0.9999719858169556,True
+2353,camellia,camellia,1.0,True
+2354,mallow,mallow,0.6842566728591919,True
+2355,mallow,fritillary,0.5884878039360046,False
+2356,mallow,lenten rose,0.34762147068977356,False
+2357,mallow,mallow,0.8740679025650024,True
+2358,mallow,mallow,0.8975380659103394,True
+2359,mallow,mallow,0.9841596484184265,True
+2360,mallow,tree mallow,0.2869774401187897,False
+2361,mallow,fritillary,0.4239732027053833,False
+2362,mallow,trumpet creeper,0.9157770872116089,False
+2363,mallow,camellia,0.42010971903800964,False
+2364,mallow,watercress,0.8448374271392822,False
+2365,mallow,camellia,0.2651360034942627,False
+2366,mallow,mallow,0.9508115649223328,True
+2367,mallow,mallow,0.9074174761772156,True
+2368,mallow,watercress,0.9071077108383179,False
+2369,mallow,tree mallow,0.9099804162979126,False
+2370,mallow,trumpet creeper,0.42013344168663025,False
+2371,mallow,mallow,0.9723353385925293,True
+2372,mallow,mallow,0.7761273384094238,True
+2373,mallow,mallow,0.9888914823532104,True
+2374,mexican petunia,mexican petunia,0.9984879493713379,True
+2375,mexican petunia,mexican petunia,0.8298956155776978,True
+2376,mexican petunia,mexican petunia,0.9922447800636292,True
+2377,mexican petunia,azalea,0.7772986888885498,False
+2378,mexican petunia,mexican petunia,0.9999579191207886,True
+2379,mexican petunia,mexican petunia,0.9999983310699463,True
+2380,mexican petunia,mexican petunia,0.9999992847442627,True
+2381,mexican petunia,mexican petunia,0.9999996423721313,True
+2382,mexican petunia,mexican petunia,0.9999654293060303,True
+2383,mexican petunia,pelargonium,0.9935302138328552,False
+2384,mexican petunia,mexican petunia,0.5753949284553528,True
+2385,mexican petunia,mexican petunia,0.9999997615814209,True
+2386,mexican petunia,mexican petunia,1.0,True
+2387,mexican petunia,mexican petunia,0.9854727387428284,True
+2388,mexican petunia,mexican petunia,0.9999926090240479,True
+2389,mexican petunia,mexican petunia,0.9376503229141235,True
+2390,mexican petunia,mexican petunia,0.9999923706054688,True
+2391,mexican petunia,mexican petunia,0.9872477054595947,True
+2392,mexican petunia,mexican petunia,0.9998489618301392,True
+2393,mexican petunia,mexican petunia,0.9980050921440125,True
+2394,mexican petunia,mexican petunia,1.0,True
+2395,mexican petunia,mexican petunia,0.9999632835388184,True
+2396,mexican petunia,balloon flower,0.5196126103401184,False
+2397,mexican petunia,mexican petunia,0.9990867376327515,True
+2398,mexican petunia,mexican petunia,0.9993000030517578,True
+2399,bromelia,bromelia,0.9999186992645264,True
+2400,bromelia,bromelia,1.0,True
+2401,bromelia,bromelia,1.0,True
+2402,bromelia,bromelia,1.0,True
+2403,bromelia,bromelia,1.0,True
+2404,bromelia,bromelia,1.0,True
+2405,bromelia,bromelia,1.0,True
+2406,bromelia,bromelia,1.0,True
+2407,bromelia,bromelia,1.0,True
+2408,bromelia,bromelia,1.0,True
+2409,bromelia,bromelia,1.0,True
+2410,bromelia,bromelia,1.0,True
+2411,bromelia,bromelia,0.9981157779693604,True
+2412,bromelia,bromelia,1.0,True
+2413,bromelia,bromelia,1.0,True
+2414,bromelia,bromelia,1.0,True
+2415,bromelia,bromelia,1.0,True
+2416,bromelia,bromelia,1.0,True
+2417,blanket flower,blanket flower,0.9925829172134399,True
+2418,blanket flower,blanket flower,1.0,True
+2419,blanket flower,blanket flower,1.0,True
+2420,blanket flower,blanket flower,1.0,True
+2421,blanket flower,blanket flower,1.0,True
+2422,blanket flower,blanket flower,1.0,True
+2423,blanket flower,blanket flower,0.9999039173126221,True
+2424,blanket flower,blanket flower,0.9999998807907104,True
+2425,blanket flower,blanket flower,0.9999998807907104,True
+2426,blanket flower,blanket flower,1.0,True
+2427,blanket flower,blanket flower,1.0,True
+2428,blanket flower,blanket flower,1.0,True
+2429,blanket flower,blanket flower,1.0,True
+2430,blanket flower,blanket flower,1.0,True
+2431,blanket flower,blanket flower,1.0,True
+2432,trumpet creeper,trumpet creeper,0.9999997615814209,True
+2433,trumpet creeper,hibiscus,0.8485507965087891,False
+2434,trumpet creeper,trumpet creeper,1.0,True
+2435,trumpet creeper,trumpet creeper,0.9806241393089294,True
+2436,trumpet creeper,geranium,0.7819852828979492,False
+2437,trumpet creeper,trumpet creeper,0.9987560510635376,True
+2438,trumpet creeper,trumpet creeper,0.9843916893005371,True
+2439,trumpet creeper,hibiscus,0.880003809928894,False
+2440,trumpet creeper,trumpet creeper,0.999985933303833,True
+2441,trumpet creeper,trumpet creeper,0.9998555183410645,True
+2442,trumpet creeper,trumpet creeper,0.9992673993110657,True
+2443,trumpet creeper,trumpet creeper,0.9998937845230103,True
+2444,trumpet creeper,trumpet creeper,0.9999958276748657,True
+2445,trumpet creeper,trumpet creeper,0.9999998807907104,True
+2446,trumpet creeper,trumpet creeper,0.9992320537567139,True
+2447,trumpet creeper,hibiscus,0.999969482421875,False
+2448,trumpet creeper,trumpet creeper,0.9964743256568909,True
+2449,blackberry lily,blackberry lily,1.0,True
+2450,blackberry lily,blackberry lily,1.0,True
+2451,blackberry lily,blackberry lily,1.0,True
+2452,blackberry lily,blackberry lily,0.9998205304145813,True
+2453,blackberry lily,blackberry lily,1.0,True
+2454,blackberry lily,blackberry lily,1.0,True
+2455,blackberry lily,blackberry lily,0.9983420372009277,True
+2456,blackberry lily,blackberry lily,1.0,True
+2457,blackberry lily,blackberry lily,1.0,True
+2458,blackberry lily,blackberry lily,1.0,True
+2459,blackberry lily,blackberry lily,1.0,True
+2460,blackberry lily,blackberry lily,0.884031355381012,True
+2461,blackberry lily,blackberry lily,1.0,True
+2462,blackberry lily,blackberry lily,1.0,True
