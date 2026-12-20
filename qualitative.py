@@ -368,6 +368,46 @@ def run_e5(config_path):
             correct=correct
         )
 
+
+    # CuPL qualitative evaluation
+    from models.cupl import zeroshot_classifier_gpt
+    from models.cupl_prompts import load_prompts
+
+    prompts = load_prompts(
+        cfg["dataset"],
+        dataset.classnames
+    )
+
+    cupl_weights = zeroshot_classifier_gpt(
+        prompts,
+        clip_model
+    )
+
+    assert cupl_weights.shape == clip_weights.shape
+
+    with torch.no_grad():
+        cupl_logits = 100.0 * test_features @ cupl_weights
+
+    cupl_accuracy = cls_acc(cupl_logits, test_labels)
+
+    print(f"CuPL accuracy: {cupl_accuracy:.2f}%")
+
+    cupl_results = get_predictions(
+        cupl_logits,
+        test_labels,
+        dataset.classnames
+    )
+
+    save_predictions(cupl_results, "CuPL")
+
+    for correct in [True, False]:
+        plot_examples(
+            cupl_results,
+            dataset.test,
+            "CuPL",
+            correct=correct
+        )
+
     # Save experiment settings
     import json
 
@@ -391,7 +431,7 @@ def run_e5(config_path):
     )
 
     print("Saved:", settings_path)
-    print("E5 CLIP and Tip-Adapter analysis completed!")
+    print("E5 CLIP, Tip-Adapter, and CuPL analysis completed!")
 
 
 if __name__ == "__main__":
