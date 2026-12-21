@@ -1,0 +1,11 @@
+{
+  "dataset": "Flowers102",
+  "backbone": "RN50",
+  "shots": 16,
+  "seed": 1,
+  "augment_epoch": 10,
+  "best_beta": 27.295499999999997,
+  "best_alpha": 30.04,
+  "clip_accuracy": 66.05765326837191,
+  "tip_accuracy": 90.2557856272838
+}
