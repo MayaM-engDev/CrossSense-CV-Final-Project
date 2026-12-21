@@ -1,7 +1,9 @@
 # Adapted from https://github.com/gaopengcuhk/Tip-Adapter (commit d0e2d6f), main.py: main
 # Changes: use our ported modules (models/, features/, eval/) instead of utils.py;
 #          add --method / --shots / --root_path / --backbone; add CuPL as a method;
-#          write one result row per run to results/<method>.csv (header from eval/metrics.py).
+#          write one result row per run to results/<method>.csv (header from eval/metrics.py);
+#          a re-run replaces its own row instead of adding a duplicate; ported Tip-Adapter-F rows go to
+#          results/ported/ so the graded results/tip_adapter_f.csv (official-log numbers) is never touched.
 #
 # One command per result, for example:
 #   python run.py --config configs/oxford_flowers.yaml --method cupl
@@ -11,6 +13,7 @@
 import paths  # noqa: F401  (puts third_party/Tip-Adapter on sys.path for clip and datasets)
 
 import os
+import csv
 import random
 import argparse
 import yaml
@@ -33,7 +36,7 @@ DATASET_NAMES = {"caltech101": "Caltech101", "oxford_flowers": "Flowers102"}
 METHOD_NAMES = {"zeroshot": "CLIP zero-shot", "tip_adapter": "Tip-Adapter",
                 "tip_adapter_f": "Tip-Adapter-F", "cupl": "CuPL"}
 CSV_FILES = {"zeroshot": "results/zeroshot.csv", "tip_adapter": "results/tip_adapter.csv",
-             "tip_adapter_f": "results/tip_adapter_f.csv", "cupl": "results/cupl.csv"}
+             "tip_adapter_f": "results/ported/tip_adapter_f.csv", "cupl": "results/cupl.csv"}
 
 
 def get_arguments():
@@ -51,14 +54,31 @@ def get_arguments():
     return args
 
 
+def drop_same_setting(csv_path, row):
+    """Remove an earlier row for the same dataset/backbone/protocol/method/shots, so a re-run replaces it."""
+    if not os.path.isfile(csv_path):
+        return
+    key = ("dataset", "backbone", "protocol", "method", "shots")
+    with open(csv_path, newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        fieldnames, rows = reader.fieldnames, list(reader)
+    kept = [r for r in rows if any(str(r.get(k, "")) != str(row[k]) for k in key)]
+    if len(kept) != len(rows):
+        with open(csv_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(kept)
+
+
 def save_row(cfg, method, accuracy, enabled=True):
-    """Append one standardized row to results/<method>.csv."""
+    """Write one standardized row to results/<method>.csv, replacing an earlier row for the same setting."""
     shots = 0 if method in ("zeroshot", "cupl") else cfg['shots']
     row = {"dataset": DATASET_NAMES.get(cfg['dataset'], cfg['dataset']), "backbone": cfg['backbone'],
            "protocol": "paper_split", "method": METHOD_NAMES[method], "shots": shots,
            "accuracy": round(float(accuracy), 2)}
     print(f"RESULT {row}")
     if enabled:
+        drop_same_setting(CSV_FILES[method], row)
         save_result_csv(CSV_FILES[method], row)
 
 

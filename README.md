@@ -42,7 +42,7 @@ DATA/
 
 ## Reproducing every number
 
-All commands run from the repo root. Each run appends one row to its CSV in `results/`.
+All commands run from the repo root. Each `run.py` run writes one row to its CSV in `results/`, replacing an earlier row for the same setting. Ported Tip-Adapter-F rows go to `results/ported/tip_adapter_f.csv`, so the graded `results/tip_adapter_f.csv` keeps the official-log numbers.
 
 ```bash
 # Official Tip-Adapter code, unchanged (10 logs in results/official/)  - member 6
