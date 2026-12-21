@@ -1,0 +1,52 @@
+PyTorch: 2.14.1+cu130 | Pillow: 13.0.0 | CUDA: True
+Cloning into '/content/CrossSense-CV-Final-Project'...
+remote: Enumerating objects: 202, done.
+remote: Counting objects: 100% (86/86), done.
+remote: Compressing objects: 100% (41/41), done.
+remote: Total 202 (delta 55), reused 47 (delta 45), pack-reused 116 (from 1)
+Receiving objects: 100% (202/202), 41.62 MiB | 18.65 MiB/s, done.
+Resolving deltas: 100% (78/78), done.
+Submodule 'third_party/CuPL' (https://github.com/sarahpratt/CuPL) registered for path 'third_party/CuPL'
+Submodule 'third_party/Tip-Adapter' (https://github.com/gaopengcuhk/Tip-Adapter) registered for path 'third_party/Tip-Adapter'
+Cloning into '/content/CrossSense-CV-Final-Project/third_party/CuPL'...
+remote: Enumerating objects: 56, done.
+remote: Counting objects: 100% (56/56), done.
+remote: Compressing objects: 100% (53/53), done.
+remote: Total 56 (delta 6), reused 52 (delta 2), pack-reused 0 (from 0)
+Receiving objects: 100% (56/56), 4.68 MiB | 15.61 MiB/s, done.
+Resolving deltas: 100% (6/6), done.
+Cloning into '/content/CrossSense-CV-Final-Project/third_party/Tip-Adapter'...
+remote: Enumerating objects: 156, done.
+remote: Counting objects: 100% (63/63), done.
+remote: Compressing objects: 100% (33/33), done.
+remote: Total 156 (delta 48), reused 30 (delta 30), pack-reused 93 (from 1)
+Receiving objects: 100% (156/156), 7.60 MiB | 19.59 MiB/s, done.
+Resolving deltas: 100% (64/64), done.
+Submodule path 'third_party/CuPL': checked out '719619c829792ff8f37298266e941b7f077c7f5c'
+Submodule path 'third_party/Tip-Adapter': checked out 'd0e2d6f8c5feb8b6ce937b757810761f7155d4d5'
+Loading CLIP ViT-L/14 on cuda...
+/usr/local/lib/python3.13/dist-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+Loading Flowers102 official test split from '/content/flowers_local'...
+100% 345M/345M [00:20<00:00, 17.0MB/s]
+100% 502/502 [00:00<00:00, 2.05MB/s]
+100% 15.0k/15.0k [00:00<00:00, 56.9MB/s]
+Mapped all 102 Flowers102 classes to CuPL prompt keys.
+Extracting Flowers102 test features: 100% 97/97 [01:31<00:00,  1.06it/s]
+
+Building standard CLIP zero-shot classifier...
+Encoding text prompts: 100% 102/102 [00:01<00:00, 94.15it/s]
+
+Building CuPL zero-shot classifier...
+Encoding text prompts: 100% 102/102 [00:02<00:00, 36.25it/s]
+
+=== Experiment E2: Flowers102 Official Test Split (ViT-L/14) ===
+CLIP zero-shot | Top-1: 79.20% | Mean-per-class: 79.35% | Paper target: 78.53% (Top-1 diff: +0.67%)
+CuPL           | Top-1: 80.73% | Mean-per-class: 80.14% | Paper target: 79.67% (Top-1 diff: +1.06%)
+CuPL vs Standard gain | Top-1: +1.53% | Mean-per-class: +0.80%
+
+Saved results to results/cupl_official.csv
+================ 1. CSV RESULT ================
+dataset,backbone,protocol,method,shots,accuracy
+Flowers102,ViT-L/14,official_test,CLIP zero-shot,0,79.20
+Flowers102,ViT-L/14,official_test,CuPL,0,80.73
