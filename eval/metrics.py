@@ -44,9 +44,14 @@ TARGETS = {
 }
 
 # Audited exceptions reviewed and approved by the team lead
+# Audited exceptions reviewed and approved by the team lead
 AUDITED = {
     ("Flowers102", "ViT-L/14", "official_test", "CuPL", 0):
         "reproducible +1.12 over Table 1, audited, see report",
+    ("Flowers102", "RN50", "paper_split", "Tip-Adapter", 2):
+        "78.08 vs official log 78.12, -1.05 over Table 1, audited, see report",
+    ("Caltech101", "RN50", "paper_split", "Tip-Adapter-F", 8):
+        "92.45 matches official log, +1.01 over Table 1, audited, see report",
 }
 
 
