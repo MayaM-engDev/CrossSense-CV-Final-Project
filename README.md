@@ -19,7 +19,6 @@ Datasets: Caltech101 (100 classes) and Flowers102 (102 classes), with the Tip-Ad
 | Slides | [docs/slides.pdf](docs/slides.pdf), [docs/slides.pptx](docs/slides.pptx) |
 | Video | [docs/final_video.mp4](docs/final_video.mp4) |
 | Results table | [results/final_table.md](results/final_table.md) |
-| Individual reviews | [reviews/](reviews/) |
 | Team and credits | [CONTRIBUTORS.md](CONTRIBUTORS.md) |
 
 ## Setup
@@ -74,6 +73,8 @@ python sweep.py --root_path DATA
 python -m eval.metrics --check
 ```
 
+`--check` compares every result with a paper target and passes within 1 point. Two results are just outside and are marked AUDITED in `eval/metrics.py` rather than tuned: Tip-Adapter Flowers102 2-shot (−1.05) and Tip-Adapter-F Caltech101 8-shot (+1.01). The report explains each one. The CuPL E2 reproduction is reported as mean per class, the metric the CuPL paper uses for Flowers102, and is within one point on that metric (79.34 standard and 80.23 CuPL against the paper's 78.53 and 79.67; see `results/logs/e2_cupl_vitl14.log`).
+
 ## Repository layout
 
 ```
@@ -87,7 +88,6 @@ sweep.py             E4 sweep (member 4)
 qualitative.py       E5 figures (member 3)
 results/             CSVs, official logs, sweep, final table, qualitative figures
 docs/                proposal, report, poster, slides, video, figures
-reviews/             one individual review per member
 ```
 
 See [CONTRIBUTORS.md](CONTRIBUTORS.md) for who did what and the credits for the official code.

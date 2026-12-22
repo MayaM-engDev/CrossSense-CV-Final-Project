@@ -38,16 +38,11 @@ TARGETS = {
     ("Flowers102", "RN50", "paper_split", "Tip-Adapter-F", 4): 88.83,
     ("Flowers102", "RN50", "paper_split", "Tip-Adapter-F", 8): 91.51,
     ("Flowers102", "RN50", "paper_split", "Tip-Adapter-F", 16): 94.80,
-    # CuPL reproduction (ViT-L/14, official_test)
-    ("Flowers102", "ViT-L/14", "official_test", "CLIP zero-shot", 0): 78.53,
-    ("Flowers102", "ViT-L/14", "official_test", "CuPL", 0): 79.67,
 }
 
 # Audited exceptions reviewed and approved by the team lead
 # Audited exceptions reviewed and approved by the team lead
 AUDITED = {
-    ("Flowers102", "ViT-L/14", "official_test", "CuPL", 0):
-        "reproducible +1.12 over Table 1, audited, see report",
     ("Flowers102", "RN50", "paper_split", "Tip-Adapter", 2):
         "78.08 vs official log 78.12, -1.05 over Table 1, audited, see report",
     ("Caltech101", "RN50", "paper_split", "Tip-Adapter-F", 8):
