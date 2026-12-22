@@ -17,7 +17,6 @@ Datasets: Caltech101 (100 classes) and Flowers102 (102 classes), with the Tip-Ad
 | Report | [docs/report.pdf](docs/report.pdf) |
 | Poster | [docs/poster.pdf](docs/poster.pdf) |
 | Slides | [docs/slides.pdf](docs/slides.pdf), [docs/slides.pptx](docs/slides.pptx) |
-| Video | [docs/final_video.mp4](docs/final_video.mp4) |
 | Results table | [results/final_table.md](results/final_table.md) |
 | Team and credits | [CONTRIBUTORS.md](CONTRIBUTORS.md) |
 
